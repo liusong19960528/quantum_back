@@ -1,0 +1,1393 @@
+{
+    "H(u,x) is the Hamilton function. ": {
+        "en": "H(u,x) is the Hamilton function. ",
+        "fr": "H(u,x) est la fonction de Hamilton.",
+        "zh": "H(u，x) 是Hamilton函数。"
+    },
+    "ν is the diffusion coefficient of the burgers equation.": {
+        "en": "ν is the diffusion coefficient of the burgers equation.",
+        "fr": "ν est le coefficient de diffusion de équation des burgers.",
+        "zh": "ν 是burgers方程的扩散系数。"
+    },
+    "$f(u)$ is the flow function of the density $u$ which means the number of vehicles passing a point per unit of time.": {
+        "en": "f(u) is the flow function of the density u which means the number of vehicles passing a point per unit of time.",
+        "fr": "f(u) est la fonction de flux de la densité u qui signifie le nombre de véhicules passant un point par unité de temps.",
+        "zh": "f(u) 是密度 u 的流量函数，表示每单位时间通过一个点的车辆数量。"
+    },
+    "$g(u)$ is the flow function of the density $u$ which means the number of vehicles passing a point per unit of time.": {
+        "en": "g(u) is the flow function of the density u which means the number of vehicles passing a point per unit of time.",
+        "fr": "g(u) est la fonction de flux de la densité u qui signifie le nombre de véhicules passant un point par unité de temps.",
+        "zh": "g(u) 是密度 u 的流量函数，表示每单位时间通过一个点的车辆数量。"
+    },
+    "1D Advection equation": {
+        "en": "1D Advection equation",
+        "fr": "Équation d'advection en 1D",
+        "zh": "1D 对流方程"
+    },
+    "1D Backward heat equation": {
+        "en": "1D Backward heat equation",
+        "fr": "Équation de la chaleur 1D arrière",
+        "zh": "1D 后向热方程"
+    },
+    "1D Black Scholes equation": {
+        "en": "1D Black Scholes equation",
+        "fr": "Équation de Black-Scholes en 1D",
+        "zh": "1D Black Scholes 方程"
+    },
+    "1D Burgers equation": {
+        "en": "1D Burgers equation",
+        "fr": "Équation des burgers 1D",
+        "zh": "1D Burgers 方程"
+    },
+    "1D Elastic wave equation": {
+        "en": "1D Elastic wave equation",
+        "fr": "Équation de l'onde élastique en 1D",
+        "zh": "1D 弹性波方程"
+    },
+    "1D Forward heat equation": {
+        "en": "1D Forward heat equation",
+        "fr": "Équation de la chaleur 1D avant",
+        "zh": "1D 前向热方程"
+    },
+    "1D Forward heat equation with variable coefficient": {
+        "en": "1D Forward heat equation with variable coefficient",
+        "fr": "Equation de convection thermique 1D avec coefficient variable",
+        "zh": "1D 变系数前向热传导方程"
+    },
+    "1D Hamilton Jacobi Equation": {
+        "en": "1D Hamilton Jacobi Equation",
+        "fr": "1D Équation de Hamilton Jacobi",
+        "zh": "1D 哈密顿雅可比方程"
+    },
+    "1D Heat equation": {
+        "en": "1D Heat equation",
+        "fr": "Équation de la chaleur en 1D",
+        "zh": "1D 热方程"
+    },
+    "1D Helmholtz equation": {
+        "en": "1D Helmholtz equation",
+        "fr": "Équation de Helmholtz 1D",
+        "zh": "1D 亥姆霍兹方程"
+    },
+    "1D Multiscale elliptic equation": {
+        "en": "1D Multiscale elliptic equation",
+        "fr": "Equation elliptique multi-échelle 1D",
+        "zh": "1D 多尺度椭圆方程"
+    },
+    "1D Multiscale transport equation": {
+        "en": "1D Multiscale transport equation",
+        "fr": "Équation de transport à échelles multiples 1D",
+        "zh": "1D 多尺度输运方程"
+    },
+    "1D Ornstein-Uhlenbeck process": {
+        "en": "1D Ornstein-Uhlenbeck process",
+        "fr": "Processus d'Ornstein-Uhlenbeck 1D",
+        "zh": "1D Ornstein-Uhlenbeck 过程"
+    },
+    "1D Reduced Maxwell equation": {
+        "en": "1D Reduced Maxwell equation",
+        "fr": "Equation de Maxwell réduite 1D",
+        "zh": "1D 简化麦克斯韦方程"
+    },
+    "1D Traffic flow equation": {
+        "en": "1D Traffic flow equation",
+        "fr": "Équation de flux de trafic 1D",
+        "zh": "1D 交通流方程"
+    },
+    "2D Backward heat equation": {
+        "en": "2D Backward heat equation",
+        "fr": "Équation de la chaleur 2D arrière",
+        "zh": "2D 后向热方程"
+    },
+    "2D Burgers equation": {
+        "en": "2D Burgers equation",
+        "fr": "Équation de Burgers 2D",
+        "zh": "2D Burgers方程"
+    },
+    "2D Elastic wave equation": {
+        "en": "2D Elastic wave equation",
+        "fr": "Équation des ondes élastiques 2D",
+        "zh": "2D 弹性波方程"
+    },
+    "2D Forward heat equation": {
+        "en": "2D Forward heat equation",
+        "fr": "Équation de la chaleur 2D avant",
+        "zh": "2D 前向热方程"
+    },
+    "2D Heat equation": {
+        "en": "2D Heat equation",
+        "fr": "Équation de la chaleur en 2D",
+        "zh": "2D 热方程"
+    },
+    "2D Heat equation initial value": {
+        "en": "2D Heat equation initial value",
+        "fr": "Valeur initiale de l'équation de la chaleur en 2D",
+        "zh": "2D 热方程初值"
+    },
+    "2D Sine function": {
+        "en": "2D Sine function",
+        "fr": "2D fonction de sinus",
+        "zh": "2D 正弦函数"
+    },
+    "2D Time-dependent Schrödinger equation": {
+        "en": "2D Time-dependent Schrödinger equation",
+        "fr": "Équation de Schrödinger 2D dépendante du temps",
+        "zh": "2D 时变薛定谔方程"
+    },
+    "A1": {
+        "en": "A1",
+        "fr": "A1",
+        "zh": "A1"
+    },
+    "A2": {
+        "en": "A2",
+        "fr": "A2",
+        "zh": "A2"
+    },
+    "A_1 is a constant, which determines the first parameter of left Robin boundary.": {
+        "en": "A_1 is a constant, which determines the first parameter of left Robin boundary.",
+        "fr": "A_1 est une constante qui détermine le premier paramètre de la limite gauche de Robin.",
+        "zh": "A_1是一个常数，它决定了左罗宾边界的第一个参数。"
+    },
+    "A_2 is a constant, which determines the first parameter of right Robin boundary.": {
+        "en": "A_2 is a constant, which determines the first parameter of right Robin boundary.",
+        "fr": "A_2 est une constante qui détermine le premier paramètre de la limite droite de Robin.",
+        "zh": "A_2是一个常数，它决定了右罗宾边界的第一个参数。"
+    },
+    "Absorbing boundary": {
+        "en": "Absorbing boundary",
+        "fr": "Frontière absorbante",
+        "zh": "吸收边界"
+    },
+    "Absorption coefficient": {
+        "en": "Absorption coefficient",
+        "fr": "Coefficient d'absorption",
+        "zh": "吸收系数"
+    },
+    "Advection equation": {
+        "en": "Advection equation",
+        "fr": "Équation d'advection",
+        "zh": "对流方程"
+    },
+    "After the Schrödingerization method, the solution is recovered at the point p. If p is not specified, the default value is 1.": {
+        "en": "After the Schrödingerization method, the solution is recovered at the point p. If p is not specified, the default value is 1.",
+        "fr": "Après la méthode de Schrödingerization, la solution est récupérée au point p. Si p n'est pas spécifié, la valeur par défaut est 1.",
+        "zh": "在薛定谔化之后，在点p处重构原方程的解。如果未指定p，则默认值为1。"
+    },
+    "Amplitude for -ImW": {
+        "en": "Amplitude for -ImW",
+        "fr": "Amplitude pour -ImW",
+        "zh": "复吸收势函数的振幅"
+    },
+    "Artificial boundary condition": {
+        "en": "Artificial boundary condition",
+        "fr": "Condition de frontière artificielle",
+        "zh": "人工边界条件"
+    },
+    "Average free path": {
+        "en": "Average free path",
+        "fr": "Chemin libre moyen",
+        "zh": "平均自由程"
+    },
+    "B0(x) is the initial function of magnetic field Bz. ": {
+        "en": "B0(x) is the initial function of magnetic field Bz. ",
+        "fr": "B0(x) est la fonction initiale de la champ magnétique Bz. ",
+        "zh": "B0(x)是磁场 Bz 的初始函数。 "
+    },
+    "B1": {
+        "en": "B1",
+        "fr": "B1",
+        "zh": "B1"
+    },
+    "B2": {
+        "en": "B2",
+        "fr": "B2",
+        "zh": "B2"
+    },
+    "B_1 is a constant, which determines the second parameter of left Robin boundary.": {
+        "en": "B_1 is a constant, which determines the second parameter of left Robin boundary.",
+        "fr": "B_1 est une constante, qui détermine le deuxième paramètre de la limite gauche de Robin.",
+        "zh": "B_1是常数，其确定左罗宾边界的第二参数。"
+    },
+    "B_2 is a constant, which determines the second parameter of right Robin boundary.": {
+        "en": "B_2 is a constant, which determines the second parameter of right Robin boundary.",
+        "fr": "B_2 est une constante, qui détermine le second paramètre de la limite de Robin droite.",
+        "zh": "B_2是一个常数，它决定了右罗宾边界的第二个参数。"
+    },
+    "Black-Scholes equation": {
+        "en": "Black-Scholes equation",
+        "fr": "Équation de Black-Scholes",
+        "zh": "Black-Scholes方程"
+    },
+    "Block-encoding": {
+        "en": "Block-encoding",
+        "fr": "Block-encoding",
+        "zh": "块编码"
+    },
+    "Burgers equation": {
+        "en": "Burgers equation",
+        "fr": "Équation de Burgers",
+        "zh": "Burgers方程"
+    },
+    "C1": {
+        "en": "C1",
+        "fr": "C1",
+        "zh": "C1"
+    },
+    "C2": {
+        "en": "C2",
+        "fr": "C2",
+        "zh": "C2"
+    },
+    "C_1 is a constant, which determines the third parameter of left Robin boundary.": {
+        "en": "C_1 is a constant, which determines the third parameter of left Robin boundary.",
+        "fr": "C_1 est une constante qui détermine le troisième paramètre de la limite gauche de Robin.",
+        "zh": "C_1是一个常数，它决定了左罗宾边界的第三个参数。"
+    },
+    "C_2 is a constant, which determines the third parameter of right Robin boundary.": {
+        "en": "C_2 is a constant, which determines the third parameter of right Robin boundary.",
+        "fr": "C_2 est une constante, qui détermine le troisième paramètre de la limite droite de Robin.",
+        "zh": "C_2是一个常数，它决定了右罗宾边界的第三个参数。"
+    },
+    "Central difference scheme": {
+        "en": "Central difference scheme",
+        "fr": "Schéma de différences centrales",
+        "zh": "中心差分法"
+    },
+    "Chinatelecom Tianyan Quantum": {
+        "en": "Chinatelecom Tianyan Quantum",
+        "fr": "Moyenne des télécommunications",
+        "zh": "中电信天衍"
+    },
+    "Classical implementation": {
+        "en": "Classical implementation",
+        "fr": "Implémentation classique",
+        "zh": "经典实现"
+    },
+    "Cole-Hopf": {
+        "en": "Cole-Hopf",
+        "fr": "Cole-Hopf",
+        "zh": "Cole-Hopf方法"
+    },
+    "Complete": {
+        "en": "Complete",
+        "fr": "Complet",
+        "zh": "完成"
+    },
+    "Complex absorbing potentials": {
+        "en": "Complex absorbing potentials",
+        "fr": "Potentiels absorbants complexes",
+        "zh": "复吸收势函数"
+    },
+    "Computation stopped by user": {
+        "en": "Computation stopped by user",
+        "fr": "Calcul arrêté par l'utilisateur",
+        "zh": "计算已由用户停止"
+    },
+    "Computational domain length": {
+        "en": "Computational domain length",
+        "fr": "Longueur du domaine de calcul",
+        "zh": "计算区域长度"
+    },
+    "Constant Dirichlet boundary": {
+        "en": "Constant Dirichlet boundary",
+        "fr": "Frontière de Dirichlet constante",
+        "zh": "齐次迪利克雷边界"
+    },
+    "Constant Neumann boundary": {
+        "en": "Constant Neumann boundary",
+        "fr": "Limite de Neumann constante",
+        "zh": "常数诺伊曼边界"
+    },
+    "Constant Robin boundary": {
+        "en": "Constant Robin boundary",
+        "fr": "Limite de Robin constante",
+        "zh": "恒定的罗宾边界"
+    },
+    "Customized initial function": {
+        "en": "Customized initial function",
+        "fr": "Fonction d'initialisation personnalisée",
+        "zh": "自定义初始函数"
+    },
+    "Customized initial function of electric field Ey": {
+        "en": "Customized initial function of electric field Ey",
+        "fr": "Fonction initiale personnalisée de la champ électrique Ey",
+        "zh": "自定义电场 Ey 的初始函数"
+    },
+    "Customized initial function of magnetic field Bz": {
+        "en": "Customized initial function of magnetic field B_z",
+        "fr": "Fonction initiale personnalisée de la champ magnétique B_z",
+        "zh": "自定义磁场 Bz 的初始函数"
+    },
+    "Customized initial function of stress sigma": {
+        "en": "Customized initial function of stress σ",
+        "fr": "Fonction initiale personnalisée de stress σ",
+        "zh": "应力σ的定制初始功能"
+    },
+    "Customized initial function of stress σ": {
+        "en": "Customized initial function of stress σ",
+        "fr": "Fonction initiale personnalisée de stress σ",
+        "zh": "自定义初始应力σ"
+    },
+    "Customized initial function of stress σ11": {
+        "en": "Customized initial function of stress σ11",
+        "fr": "Fonction initiale personnalisée de la contrainte σ11",
+        "zh": "自定义初始应力 σ11"
+    },
+    "Customized initial function of velocity v": {
+        "en": "Customized initial function of velocity v",
+        "fr": "Fonction initiale personnalisée de la vitesse v",
+        "zh": "自定义初始速度v"
+    },
+    "Customized initial function of velocity v1": {
+        "en": "Customized initial function of velocity v1",
+        "fr": "Fonction initiale personnalisée de la vitesse v1",
+        "zh": "自定义初始速度v1"
+    },
+    "Define the velocity and stress operator, the original equation can be transformed into a first-order formulation.": {
+        "en": "Define the velocity and stress operator, the original equation can be transformed into a first-order formulation.",
+        "fr": "Définissez l'opérateur de vitesse et de contrainte, l'équation originale peut être transformée en une formulation de premier ordre.",
+        "zh": "定义速度和应力算子，可以将原始方程转化为一阶公式。"
+    },
+    "Density of the medium": {
+        "en": "Density of the medium",
+        "fr": "Densité du milieu",
+        "zh": "介质密度"
+    },
+    "Diffusion coefficient": {
+        "en": "Diffusion coefficient",
+        "fr": "Coefficient de diffusion",
+        "zh": "扩散系数"
+    },
+    "Diffusive relaxation scheme": {
+        "en": "Diffusive relaxation scheme",
+        "fr": "Schéma de relaxation diffusive",
+        "zh": "扩散弛豫格式"
+    },
+    "Dirichlet boundary": {
+        "en": "Dirichlet boundary",
+        "fr": "Frontière de Dirichlet",
+        "zh": "迪利克雷边界"
+    },
+    "Discontinuous function": {
+        "en": "Discontinuous function",
+        "fr": "Fonction discontinue",
+        "zh": "间断函数"
+    },
+    "E0(x) is the initial function of electric field Ey. ": {
+        "en": "E0(x) is the initial function of electric field Ey. ",
+        "fr": "E0(x) est la fonction initiale de la champ électrique Ey. ",
+        "zh": "E0(x)是电场 Ey 的初始函数。 "
+    },
+    "ERROR: Block-encoding will be supported soon! Please select another method!": {
+        "en": "ERROR: Block-encoding will be supported soon! Please select another method!",
+        "fr": "ERREUR: Block-encodage sera pris en charge bientôt! Veuillez sélectionner une autre méthode!",
+        "zh": "错误: 块编码将很快得到支持!请选择其他方法!"
+    },
+    "ERROR: Invalid derivative expression! Only support constant derivative now!": {
+        "en": "ERROR: Invalid derivative expression! Only support constant derivative now!",
+        "fr": "ERREUR: expression dérivée non valide! Seulement soutenir dérivée constante maintenant!",
+        "zh": "错误: 无效的导数表达式!现在只支持常量导数!"
+    },
+    "ERROR: Invalid derivative expression! Please check $.hamiltonian.derivative in custom JSON.": {
+        "en": "ERROR: Invalid derivative expression! Please check $.hamiltonian.derivative in custom JSON.",
+        "fr": "ERREUR: expression dérivée non valide! Veuillez vérifier $ .hamiltonian.de rivative dans JSON personnalisé.",
+        "zh": "错误: 无效的导数表达式!请检查自定义JSON中的 $.Hamiltonian.derivative。"
+    },
+    "ERROR: Invalid derivative index! Only 1-dimensional variables are supported. For such variables, the index must be 0, 1, or a string of 'x' (e.g., the string 'xx' denotes 'd_\\{xx\\}').": {
+        "en": "ERROR: Invalid derivative index! Only 1-dimensional variables are supported. For such variables, the index must be 0, 1, or a string of 'x' (e.g., the string 'xx' denotes 'd_\\{xx\\}').",
+        "fr": "ERREUR: Index dérivé non valide! Seules les variables à une dimension sont prises en charge. Pour de telles variables, l'index doit être 0, 1, ou une chaîne de 'x' (par exemple, la chaîne 'xx' désigne 'd _\\{ xx \\}').",
+        "zh": "错误: 导数索引无效!仅支持一维变量。对于这样的变量，索引必须是0、1或 x 的字符串 (例如，字符串 xx 表示 d _\\{ xx \\}.)。"
+    },
+    "ERROR: Invalid function expression! Please check if there is any missing parameters.": {
+        "en": "ERROR: Invalid function expression! Please check if there is any missing parameters.",
+        "fr": "ERREUR: expression de fonction non valide! Veuillez vérifier s'il y a des paramètres manquants.",
+        "zh": "错误: 无效的函数表达式!请检查是否有任何缺少的参数。"
+    },
+    "ERROR: Invalid initial condition expression!": {
+        "en": "ERROR: Invalid initial condition expression!",
+        "fr": "ERREUR: expression de condition initiale non valide!",
+        "zh": "错误: 初始条件表达式无效!"
+    },
+    "ERROR: Invalid source term or non-zero boundaries detected! The block-encoding method will support these features soon!": {
+        "en": "ERROR: Invalid source term or non-zero boundaries detected! The block-encoding method will support these features soon!",
+        "fr": "ERREUR: Terme source invalide ou limites non nulles détectées! La méthode de codage par blocs prendra bientôt en charge ces fonctionnalités!",
+        "zh": "错误: 检测到无效的源项或非零边界!块编码方法将很快支持这些功能!"
+    },
+    "ERROR: Invalid source term! For a functional source term, please define it as a custom function in the 'Equation parameter' section, and cite the function name in the derivative.": {
+        "en": "ERROR: Invalid source term! For a functional source term, please define it as a custom function in the 'Equation parameter' section, and cite the function name in the derivative.",
+        "fr": "ERREUR: Terme source invalide! Pour un terme source fonctionnel, définissez-le comme une fonction personnalisée dans la section 'Paramètre', et citez le nom de la fonction dans la dérivée.",
+        "zh": "错误: 源项无效!对于函数形式的源项，请在 “方程参数” 部分将其定义为自定义函数，并在导数中引用函数名称。"
+    },
+    "ERROR: Loading custom algorithm failed, please contact the administrator!": {
+        "en": "ERROR: Loading custom algorithm failed, please contact the administrator!",
+        "fr": "ERREUR: Chargement algorithme personnalisé échoué, s'il vous plaît contacter l'administrateur!",
+        "zh": "错误: 加载自定义算法失败，请联系管理员!"
+    },
+    "ERROR: Parameter 'a' must be one or two positive numbers! Please stop the calculation and check the parameters.": {
+        "en": "ERROR: Parameter 'a' must be one or two positive numbers! Please stop the calculation and check the parameters.",
+        "fr": "ERREUR: Le paramètre 'a' doit être un ou deux nombres positifs! Veuillez arrêter le calcul et vérifier les paramètres.",
+        "zh": "错误: 参数 “a” 必须是一个或两个正数!请停止计算并检查参数。"
+    },
+    "ERROR: Running default algorithm failed, please contact the administrator!": {
+        "en": "ERROR: Running default algorithm failed, please contact the administrator!",
+        "fr": "ERREUR: L'algorithme par défaut en cours d'exécution a échoué, veuillez contacter l'administrateur!",
+        "zh": "错误: 运行默认算法失败，请联系管理员!"
+    },
+    "ERROR: The dimension of the vector does not match the matrix! Please check the construction of vectors and matrices.": {
+        "en": "ERROR: The dimension of the vector does not match the matrix! Please check the construction of vectors and matrices.",
+        "fr": "ERREUR: La dimension du vecteur ne correspond pas à la matrice! Veuillez vérifier la construction des vecteurs et des matrices.",
+        "zh": "错误: 向量的维度与矩阵不匹配!请检查向量和矩阵的构造。"
+    },
+    "ERROR: The high-order derivative is not supported. Specifically, the classical method and Lie-Trotter method support derivatives up to the 4th order, while the Block-encoding method supports derivatives up to the 2nd order.": {
+        "en": "ERROR: The high-order derivative is not supported. Specifically, the classical method and Lie-Trotter method support derivatives up to the 4th order, while the Block-encoding method supports derivatives up to the 2nd order.",
+        "fr": "ERREUR: La dérivée d'ordre élevé n'est pas prise en charge. Plus précisément, la méthode classique et la méthode Lie-Trotter prennent en charge les dérivés jusqu'au 4ème ordre, tandis que la méthode de codage en bloc prend en charge les dérivés jusqu'au 2ème ordre.",
+        "zh": "错误: 不支持高阶导数。经典方法和Lie-Trotter方法支持高达4阶的导数，块编码方法支持高达2阶的导数。"
+    },
+    "ERROR: The matrix is not square! Please check the construction of matrices.": {
+        "en": "ERROR: The matrix is not square! Please check the construction of matrices.",
+        "fr": "ERREUR: La matrice n'est pas carrée! Veuillez vérifier la construction des matrices.",
+        "zh": "错误: 矩阵不是正方形!请检查矩阵的构造。"
+    },
+    "ERROR: The matrix is zero! Please check the input parameters.": {
+        "en": "ERROR: The matrix is zero! Please check the input parameters.",
+        "fr": "ERREUR: La matrice est nulle! Veuillez vérifier les paramètres d'entrée.",
+        "zh": "错误: 矩阵为零!请检查输入参数。"
+    },
+    "ERROR: The number of qubits is too large! Please use fewer qubits!": {
+        "en": "ERROR: The number of qubits is too large! Please use fewer qubits!",
+        "fr": "ERREUR: Le nombre de qubits est trop grand! Veuillez utiliser moins de qubits!",
+        "zh": "错误: 量子比特的数量太大!请使用更少的量子比特!"
+    },
+    "ERROR: The points parameter must be either 'two points' or 'four points'.": {
+        "en": "ERROR: The points parameter must be either 'two points' or 'four points'.",
+        "fr": "ERREUR: Le paramètre points doit être «deux points» ou «quatre points».",
+        "zh": "错误: 块编码中，points参数必须是 “two points” 或 “four points”。"
+    },
+    "ERROR: The points parameter must be one of 'periodic', or 'Dirichlet', or 'Neumann', or 'Robin'.": {
+        "en": "ERROR: The boundary condition parameter must be one of 'periodic', or 'Dirichlet', or 'Neumann', or 'Robin'.",
+        "fr": "ERREUR: Le paramètre de condition limite doit être un de «periodique», ou «Dirichlet», ou «Neumann», ou «Robin».",
+        "zh": "错误: 块编码中，边界条件参数必须是 “periodic” 、 “dirichlet” 、 “neumann” 或 “robin” 之一。"
+    },
+    "ERROR: The scheme parameter must be one of 'central', 'forward Euler', or 'backward Euler'.": {
+        "en": "ERROR: The scheme parameter must be one of 'central', 'forward Euler', or 'backward Euler'.",
+        "fr": "ERREUR: Le paramètre de schéma doit être un de 'central', 'forward Euler, ou 'backward Euler'.",
+        "zh": "错误: 离散格式必须是 “central” 、 “forward Euler” 或 “backward Euler” 之一。"
+    },
+    "ERROR: The small-scale ε should be smaller than the grid size dx!": {
+        "en": "ERROR: The small-scale ε should be smaller than the grid size dx!",
+        "fr": "ERREUR: ε à petite échelle devrait être plus petit que la taille de la grille dx!",
+        "zh": "错误: 小尺度ε应该小于网格大小dx!"
+    },
+    "ERROR: Unable to process the initial condition automatically. Kindly check the setup.": {
+        "en": "ERROR: Unable to process the initial condition automatically. Kindly check the setup.",
+        "fr": "ERREUR: Impossible de traiter la condition initiale automatiquement. Veuillez vérifier la configuration.",
+        "zh": "错误: 无法自动处理初始条件。请检查设置！"
+    },
+    "ERROR: Unsupported boundary condition type!": {
+        "en": "ERROR: Unsupported boundary condition type!",
+        "fr": "ERREUR: Type de condition limite non pris en charge!",
+        "zh": "错误: 不支持的边界条件类型!"
+    },
+    "ERROR: Unsupported scheme type!": {
+        "en": "ERROR: Unsupported scheme type!",
+        "fr": "ERREUR: Type de schéma non pris en charge!",
+        "zh": "错误: 不支持的离散格式类型!"
+    },
+    "Elastic wave equation": {
+        "en": "Elastic wave equation",
+        "fr": "Équation des ondes élastiques",
+        "zh": "弹性波方程"
+    },
+    "Elastic wave equation initial value": {
+        "en": "Elastic wave equation initial value",
+        "fr": "Valeur initiale de l'équation de l'onde élastique",
+        "zh": "弹性波方程初值"
+    },
+    "Environment initialized in": {
+        "en": "Environment initialized in",
+        "fr": "Environnement initialisé en",
+        "zh": "环境初始化完成，用时"
+    },
+    "Euler-Maruyama method": {
+        "en": "Euler-Maruyama method",
+        "fr": "Méthode d'Euler-Maruyama",
+        "zh": "Euler-Maruyama法"
+    },
+    "European option boundary": {
+        "en": "European option boundary",
+        "fr": "Frontière de l'option européenne",
+        "zh": "欧式期权边界"
+    },
+    "European option initial value": {
+        "en": "European option initial value",
+        "fr": "Valeur initiale de l'option européenne",
+        "zh": "欧式期权初值"
+    },
+    "Exercise price": {
+        "en": "Exercise price",
+        "fr": "Prix d'exercice",
+        "zh": "行权价格"
+    },
+    "Failed to load custom algorithm, trying to use general algorithm": {
+        "en": "Failed to load custom algorithm, trying to use general algorithm",
+        "fr": "Échec du chargement de l'algorithme personnalisé, tentative d'utilisation de l'algorithme général",
+        "zh": "加载自定义算法失败，尝试使用通用算法"
+    },
+    "Final time": {
+        "en": "Final time",
+        "fr": "Temps final",
+        "zh": "计算时间"
+    },
+    "First Lamé coefficient": {
+        "en": "First Lamé coefficient",
+        "fr": "Premier coefficient de Lamé",
+        "zh": "第一拉梅系数"
+    },
+    "Flow function": {
+        "en": "Flow function",
+        "fr": "Fonction de débit",
+        "zh": "流函数"
+    },
+    "For the Lie-Trotter method, we first transform the Black-Scholes equation into a positive constant-coefficient equation, and subsequently construct a homogeneous formula.": {
+        "en": "For the Lie-Trotter method, we first transform the Black-Scholes equation into a constant-coefficient equation, and subsequently construct a homogeneous formula.",
+        "fr": "Pour la méthode de Trotter de Lie, nous transformons d'abord l'équation de Black-Scholes en une équation de coefficients constants, et nous construisons ensuite une formule homogène.",
+        "zh": "对于 Lie-Trotter 方法，我们首先将 Black-Scholes 方程转换为一个常系数方程，然后构造它的齐次形式。"
+    },
+    "For this equation, the recover point p and the length R are chosen automatically and the input values are ignored!": {
+        "en": "For this equation, the recover point p and the length R are chosen automatically and the input values are ignored!",
+        "fr": "Pour cette équation, le point de récupération p et la longueur R sont choisis automatiquement et les valeurs d'entrée sont ignorées!",
+        "zh": "对于该方程，自动选择重构点p和长度R，并忽略输入值!"
+    },
+    "Gaussian Derivative": {
+        "en": "Gaussian derivative",
+        "fr": "Dérivée gaussien",
+        "zh": "高斯导数"
+    },
+    "Gaussian initial condition": {
+        "en": "Gaussian initial condition",
+        "fr": "État initial gaussien",
+        "zh": "高斯初始条件"
+    },
+    "H(u,x)": {
+        "en": "H(u,x)",
+        "fr": "H(u,x)",
+        "zh": "H(u,x)"
+    },
+    "Hamilton function": {
+        "en": "Hamilton function",
+        "fr": "Fonction de Hamilton",
+        "zh": "哈密顿函数"
+    },
+    "Hamilton-Jacobi equation": {
+        "en": "Hamilton-Jacobi equation",
+        "fr": "Équation de Hamilton-Jacobi",
+        "zh": "哈密顿-雅可比方程"
+    },
+    "Heat equation": {
+        "en": "Heat equation",
+        "fr": "Équation de la chaleur",
+        "zh": "热方程"
+    },
+    "Helmholtz equation": {
+        "en": "Helmholtz equation",
+        "fr": "Équation de Helmholtz",
+        "zh": "亥姆霍兹方程"
+    },
+    "Homogeneous Dirichlet boundary": {
+        "en": "Homogeneous Dirichlet boundary",
+        "fr": "Limite de Dirichlet homogène",
+        "zh": "齐次狄利克雷边界"
+    },
+    "Homogeneous formulation": {
+        "en": "Homogeneous formulation",
+        "fr": "Formulation homogène",
+        "zh": "齐次化形式"
+    },
+    "Homogenization": {
+        "en": "Homogenization",
+        "fr": "Homogénéisation",
+        "zh": "均质化"
+    },
+    "Homogenization is a preprocessing step that transforms the multiscale elliptic equation into a single-scale equation.": {
+        "en": "Homogenization is a preprocessing step that transforms the multiscale elliptic equation into a single-scale equation.",
+        "fr": "Homogénéisation est une étape de prétraitement qui transforme l'équation elliptique multi-échelle en une équation à échelle unique.",
+        "zh": "均质化是将多尺度椭圆方程转换为单尺度方程的预处理步骤。"
+    },
+    "Impedance boundary condition": {
+        "en": "Impedance boundary condition",
+        "fr": "Condition aux limites idéalisée de résistance",
+        "zh": "阻抗边界条件"
+    },
+    "Incoming boundary condition": {
+        "en": "Incoming boundary condition",
+        "fr": "Condition de frontière entrante",
+        "zh": "入射边界条件"
+    },
+    "Initial value": {
+        "en": "Initial value",
+        "fr": "Valeur initiale",
+        "zh": "初始值"
+    },
+    "Initializing calculation environment...": {
+        "en": "Initializing calculation environment...",
+        "fr": "Initialisation de l'environnement de calcul...",
+        "zh": "正在初始化计算环境..."
+    },
+    "Invalid parameter type! Expected a float or an int:": {
+        "en": "Invalid parameter type! Expected a float or an int:",
+        "fr": "Type de paramètre non valide! Prévu un float ou un int:",
+        "zh": "无效的参数类型!应为float或int:"
+    },
+    "Invalid parameter type! Expected an int or a list of ints:": {
+        "en": "Invalid parameter type! Expected an int or a list of ints:",
+        "fr": "Type de paramètre non valide! Attendu un int ou une liste d'ints:",
+        "zh": "无效的参数类型!应为int或int列表:"
+    },
+    "K is the exercise price of the Black Scholes equation, which determines the price of the stock when exercising the right.": {
+        "en": "K is the exercise price of the Black Scholes equation, which determines the price of the stock when exercising the right.",
+        "fr": "K est le prix d'exercice de l'équation de Black-Scholes, qui détermine le prix de l'action lors de l'exercice du droit.",
+        "zh": "K 为 Black Scholes 方程的行权价格，决定了行使权利时股票的价格。"
+    },
+    "L is the length of the computational domain, and the default computational domain is [-L,L]^2.": {
+        "en": "L is the length of the computational domain, and the default computational domain is [-L,L]^2.",
+        "fr": "L est la longueur du domaine de calcul, et le domaine de calcul par défaut est [-L,L]^ 2.",
+        "zh": "L是计算域的长度，默认的计算域是 [-L，L]^ 2。"
+    },
+    "L is the length of the computational domain, and the default computational domain is [0, L].": {
+        "en": "L is the length of the computational domain, and the default computational domain is [0, L].",
+        "fr": "L est la longueur du domaine de calcul, et le domaine de calcul par défaut est [0, L].",
+        "zh": "L 为计算区域的长度，默认计算区域为 [0, L]。"
+    },
+    "L is the length of the computational domain.": {
+        "en": "L is the length of the computational domain.",
+        "fr": "L est la longueur du domaine de calcul.",
+        "zh": "L是计算域的长度。"
+    },
+    "Left boundary": {
+        "en": "Left boundary",
+        "fr": "Frontière gauche",
+        "zh": "左边界"
+    },
+    "Left value": {
+        "en": "Left value",
+        "fr": "Valeur gauche",
+        "zh": "左值"
+    },
+    "Length of p region": {
+        "en": "Length of p region",
+        "fr": "Longueur de la région p",
+        "zh": "p区域长度"
+    },
+    "Level set method": {
+        "en": "Level set method",
+        "fr": "Méthode de jeu de niveau",
+        "zh": "水平集方法"
+    },
+    "Lie-Trotter": {
+        "en": "Lie-Trotter",
+        "fr": "Lie-Trotter",
+        "zh": "Lie-Trotter"
+    },
+    "Maxwell equation": {
+        "en": "Maxwell equation",
+        "fr": "Equation de Maxwell",
+        "zh": "麦克斯韦方程"
+    },
+    "Mean reversion rate": {
+        "en": "Mean reversion rate",
+        "fr": "Taux de reversion moyenne",
+        "zh": "回归率"
+    },
+    "Multiscale equation": {
+        "en": "Multiscale equation",
+        "fr": "Équation à échelles multiples",
+        "zh": "多尺度方程"
+    },
+    "Neumann boundary": {
+        "en": "Neumann boundary",
+        "fr": "Limite de Neumann",
+        "zh": "诺伊曼边界"
+    },
+    "No need to apply Schrödingerization with the current parameters.": {
+        "en": "No need to apply Schrödingerization with the current parameters.",
+        "fr": "Pas besoin d'appliquer Schrödingerization avec les paramètres actuels.",
+        "zh": "使用当前参数时不需要应用薛定谔化。"
+    },
+    "No pre-processing is required": {
+        "en": "No pre-processing is required",
+        "fr": "Aucun prétraitement n'est requis",
+        "zh": "不需要预处理"
+    },
+    "Nonhomogeneous Dirichlet boundary": {
+        "en": "Nonhomogeneous Dirichlet boundary",
+        "fr": "Limite de Dirichlet non homogène",
+        "zh": "非齐次狄利克雷边界"
+    },
+    "Not applicable": {
+        "en": "Not applicable",
+        "fr": "Non applicable",
+        "zh": "不适用"
+    },
+    "Number of ancilla qubits": {
+        "en": "Number of ancilla qubits",
+        "fr": "Nombre de qubits ancillaires",
+        "zh": "辅助量子比特数"
+    },
+    "Number of spatial qubits": {
+        "en": "Number of spatial qubits",
+        "fr": "Nombre de qubits spatiaux",
+        "zh": "空间量子比特数"
+    },
+    "Number of time steps": {
+        "en": "Number of time steps",
+        "fr": "Nombre d'étapes de temps",
+        "zh": "时间步长数"
+    },
+    "Perfect electromagnetic conductor": {
+        "en": "Perfect electromagnetic conductor",
+        "fr": "Conducteur parfait électromagnétique",
+        "zh": "完美电磁导体"
+    },
+    "Periodic boundary": {
+        "en": "Periodic boundary",
+        "fr": "Frontière périodique",
+        "zh": "周期边界"
+    },
+    "Potential function": {
+        "en": "Potential function",
+        "fr": "Fonction potentielle",
+        "zh": "势函数"
+    },
+    "Pre-conditioner": {
+        "en": "Pre-conditioner",
+        "fr": "Pré-conditionneur",
+        "zh": "预条件子"
+    },
+    "Preparing to start calculation...": {
+        "en": "Preparing to start calculation...",
+        "fr": "Préparation du démarrage du calcul...",
+        "zh": "准备开始计算..."
+    },
+    "Preprocessing": {
+        "en": "Preprocessing",
+        "fr": "Prétraitement",
+        "zh": "预处理"
+    },
+    "Q": {
+        "en": "Q",
+        "fr": "Q",
+        "zh": "Q"
+    },
+    "Q is the source term in the multiscale transport equation.": {
+        "en": "Q is the source term in the multiscale transport equation.",
+        "fr": "Q est le terme source dans l'équation de transport multi-échelle.",
+        "zh": "Q是多尺度输运方程中的源项。"
+    },
+    "Quantum Supercomputer": {
+        "en": "Quantum Supercomputer",
+        "fr": "Hyperconvergence du bouclier national",
+        "zh": "国盾量超融合计算云平台"
+    },
+    "QuantumCTek": {
+        "en": "QuantumCTek",
+        "fr": "Bouclier national Quantum",
+        "zh": "国盾量子"
+    },
+    "Recover point": {
+        "en": "Recover point",
+        "fr": "Récupérer le point",
+        "zh": "重构点"
+    },
+    "Recover point of Schrödingerization": {
+        "en": "Recover point of Schrödingerization",
+        "fr": "Point de récupération de la Schrödingerization",
+        "zh": "薛定谔化重构点"
+    },
+    "Right boundary": {
+        "en": "Right boundary",
+        "fr": "Frontière droite",
+        "zh": "右边界"
+    },
+    "Right value": {
+        "en": "Right value",
+        "fr": "Valeur droite",
+        "zh": "右值"
+    },
+    "Risk-free interest rate": {
+        "en": "Risk-free interest rate",
+        "fr": "Taux d'intérêt sans risque",
+        "zh": "无风险利率"
+    },
+    "Scattering coefficient": {
+        "en": "Scattering coefficient",
+        "fr": "Coefficient de diffusion",
+        "zh": "散射系数"
+    },
+    "Schrödinger equation": {
+        "en": "Schrödinger equation",
+        "fr": "Équation de Schrödinger",
+        "zh": "薛定谔方程"
+    },
+    "Second Lamé coefficient": {
+        "en": "Second Lamé coefficient",
+        "fr": "Deuxième coefficient de Lamé",
+        "zh": "第二拉梅系数"
+    },
+    "Since the boundary condition is u_N(t)=-Ke^(-rt), we can introduce a new variable v such that v_t=-rv, v_(N)(0)=-K.": {
+        "en": "Since the boundary condition is u_N(t)=-Ke^(-rt), we can introduce a new variable v such that v_t=-rv, v_(N)(0)=-K.",
+        "fr": "Puisque la condition aux limites est u_N(t)=-Ke ^(-rt), nous pouvons introduire une nouvelle variable v telle que v_t =-rv, v _(N)(0)=-K.",
+        "zh": "由于边界条件是u_N(t)=-Ke ^(-rt)，我们可以引入一个新的变量v，使得v_t =-rv，v_(N)(0)=-K。"
+    },
+    "Sine function": {
+        "en": "Sine function",
+        "fr": "Fonction sinus",
+        "zh": "Sine 函数"
+    },
+    "Small scale parameter": {
+        "en": "Small scale parameter",
+        "fr": "Paramètre de petite échelle",
+        "zh": "小尺度参数"
+    },
+    "Some equations need to be transformed into a better formulation.": {
+        "en": "Some equations need to be transformed into a better formulation.",
+        "fr": "Certaines équations doivent être transformées en une meilleure formulation.",
+        "zh": "有些方程需要转化为更易求解的形式。"
+    },
+    "Some equations need to be transformed into a better formulation. For details, see the documentation": {
+        "en": "Some equations need to be transformed into a better formulation. For details, see the documentation",
+        "fr": "Certaines équations doivent être transformées en une meilleure formulation. Pour plus de détails, voir la documentation",
+        "zh": "有些方程需要转化为更好的公式。有关详细信息，请参阅文档"
+    },
+    "Sommerfeld radiation condition": {
+        "en": "Sommerfeld radiation condition",
+        "fr": "Condition de radiation de Sommerfeld",
+        "zh": "Sommerfeld辐射条件"
+    },
+    "Source term": {
+        "en": "Source term",
+        "fr": "Terme source",
+        "zh": "源项"
+    },
+    "Source term function": {
+        "en": "Source term function",
+        "fr": "Fonction du terme source",
+        "zh": "源项函数"
+    },
+    "Start calculating QSP phase-factors ...": {
+        "en": "Start calculating QSP phase-factors ...",
+        "fr": "Commencez à calculer les facteurs de phase QSP...",
+        "zh": "开始计算QSP阶段因子..."
+    },
+    "Start calculation ...": {
+        "en": "Start calculation ...",
+        "fr": "Démarrer le calcul ...",
+        "zh": "开始计算 ..."
+    },
+    "Start calculation with each time step. This may take a while ...": {
+        "en": "Start calculation with each time step. This may take a while ...",
+        "fr": "Démarrer le calcul avec chaque étape de temps. Cela peut prendre un certain temps ...",
+        "zh": "开始每个时间步长的计算。这可能需要一段时间 ..."
+    },
+    "Start constructing the matrix ...": {
+        "en": "Start constructing the matrix ...",
+        "fr": "Commencer à construire la matrice ...",
+        "zh": "开始构造矩阵 ..."
+    },
+    "Start constructing the quantum circuit of the differential operator ...": {
+        "en": "Start constructing the quantum circuit of the differential operator ...",
+        "fr": "Commencer à construire le circuit quantique de l'opérateur différentiel ...",
+        "zh": "开始构建差分算子的量子线路 ..."
+    },
+    "Start creating the animation ...": {
+        "en": "Start creating the animation ...",
+        "fr": "Démarrer la création de l'animation ...",
+        "zh": "开始创建动画 ..."
+    },
+    "Start parsing JSON parameters...": {
+        "en": "Start parsing JSON parameters...",
+        "fr": "Début de l'analyse des paramètres JSON...",
+        "zh": "开始解析JSON参数..."
+    },
+    "Start parsing parameters ...": {
+        "en": "Start parsing parameters ...",
+        "fr": "Démarrer l'analyse des paramètres ...",
+        "zh": "开始分析参数 ..."
+    },
+    "Start plotting the quantum circuit ...": {
+        "en": "Start plotting the quantum circuit ...",
+        "fr": "Commencez à tracer le circuit quantique ...",
+        "zh": "开始绘制量子线路 ..."
+    },
+    "Start plotting the solution ...": {
+        "en": "Start plotting the solution ...",
+        "fr": "Commencez à tracer la solution ...",
+        "zh": "开始绘制方程的解 ..."
+    },
+    "Stochastic differential equations": {
+        "en": "Stochastic differential equations",
+        "fr": "Equations différentielles stochastiques",
+        "zh": "随机微分方程"
+    },
+    "Suggested recover point: ": {
+        "en": "Suggested recover point: ",
+        "fr": "Point de récupération suggéré: ",
+        "zh": "建议选取重构点: "
+    },
+    "T is the final time of the simulation.": {
+        "en": "T is the final time of the simulation.",
+        "fr": "T est le temps final de la simulation.",
+        "zh": "T 为计算的最终时间，默认计算时间为 [0, T]。"
+    },
+    "T is the final time of the simulation. The default calculation time is [0, T].": {
+        "en": "T is the final time of the simulation. The default calculation time is [0, T].",
+        "fr": "T est le temps final de la simulation. Le temps de calcul par défaut est [0, T].",
+        "zh": "T 为计算的最终时间，默认计算时间为 [0, T]。"
+    },
+    "Test equation": {
+        "en": "Test equation",
+        "fr": "Équation de test",
+        "zh": "测试方程"
+    },
+    "The hamiltonian evolution is classically implemented, i.e., use scipy.expm to compute the matrix exponential.": {
+        "en": "The hamiltonian evolution is classically implemented, i.e., use scipy.expm to compute the matrix exponential.",
+        "fr": "L'évolution hamiltonienne est classiquement implémentée, c'est-à-dire, utiliser scipy.expm pour calculer l'exponentielle matricielle.",
+        "zh": "哈密顿演化是经典实现的，即使用scipy.expm来计算矩阵指数。"
+    },
+    "The hamiltonian evolution operator is implemented using the Lie-Trotter method. It can be decomposed into the combinations of the evolution operator U1, U2 of the Hamiltonian H1, H2, respectively.": {
+        "en": "The hamiltonian evolution operator is implemented using the Lie-Trotter method. It can be decomposed into the combinations of the evolution operator U1, U2 of the Hamiltonian H1, H2, respectively.",
+        "fr": "L'opérateur d'évolution hamiltonien est implémenté en utilisant la méthode de Lie-Trotter. Il peut être décomposé en combinaisons de l'opérateur d'évolution U1, U2 de l'hamiltonien H1, H2, respectivement.",
+        "zh": "哈密顿演化算子是使用Lie-Trotter方法实现的。它可以分解为哈密顿量H1，H2的演化算子U1，U2的组合。"
+    },
+    "The hamiltonian evolution operator is implemented using the block-encoding method. One can first construct the block-encoding of the Hamiltonian H1, H2, and then use the quantum signal processing (QSP) method to construct the final block-encoding.": {
+        "en": "The hamiltonian evolution operator is implemented using the block-encoding method. One can first construct the block-encoding of the Hamiltonian H1, H2, and then use the quantum signal processing (QSP) method to construct the final block-encoding.",
+        "fr": "L'opérateur d'évolution hamiltonienne est mis en oeuvre à l'aide du procédé de codage par blocs. On peut d'abord construire le codage par blocs du hamiltonien H1, H2, puis utiliser la méthode de traitement du signal quantique (QSP) pour construire le codage par blocs final.",
+        "zh": "哈密顿演化算子是使用块编码方法实现的。可以首先构造哈密顿量H1、H2的块编码，然后使用量子信号处理 (QSP) 方法来构造最终的块编码。"
+    },
+    "The recover point p is too large! Please contact the administrator!": {
+        "en": "The recover point p is too large! Please contact the administrator!",
+        "fr": "Le point de récupération p est trop grand! Contactez l'administrateur!",
+        "zh": "需要的重构点p太大!请联系管理员!"
+    },
+    "Time for quantum circuit execution: ": {
+        "en": "Time for quantum circuit execution: ",
+        "fr": "Temps pour l'exécution du circuit quantique:",
+        "zh": "量子线路执行时间:"
+    },
+    "Time step": {
+        "en": "Time step",
+        "fr": "Pas de temps",
+        "zh": "时间步长"
+    },
+    "Traffic flow equation": {
+        "en": "Traffic flow equation",
+        "fr": "Équation du flux de trafic",
+        "zh": "交通流方程"
+    },
+    "Transform a nonlinear PDE to a higher-dimension linear PDE by using level set method": {
+        "en": "Transform a nonlinear PDE to a higher-dimension linear PDE by using level set method",
+        "fr": "Transformer une PDE non linéaire en une PDE linéaire de dimension supérieure en utilisant la méthode de jeu de niveaux",
+        "zh": "使用水平集方法将非线性PDE转换为高维线性PDE"
+    },
+    "Transform the burgers function to a heat function": {
+        "en": "Transform the burgers function to a heat function",
+        "fr": "Transformer la fonction des hamburgers en fonction de chaleur",
+        "zh": "将burgers函数转换为heat函数"
+    },
+    "Upwind scheme": {
+        "en": "Upwind scheme",
+        "fr": "Schéma amont",
+        "zh": "迎风格式"
+    },
+    "Using CPU device for calculation.": {
+        "en": "Using CPU device for calculation.",
+        "fr": "Utilisation du périphérique CPU pour le calcul.",
+        "zh": "使用CPU设备进行计算。"
+    },
+    "Using GPU device for calculation.": {
+        "en": "Using GPU device for calculation.",
+        "fr": "Utilisation du périphérique GPU pour le calcul.",
+        "zh": "使用GPU设备进行计算。"
+    },
+    "V is the potential function in the 2D time-dependent Schrödinger equation.": {
+        "en": "V is the potential function in the 2D time-dependent Schrödinger equation.",
+        "fr": "V est la fonction du potentiel dans l'équation de Schrödinger 2D dépendante du temps.",
+        "zh": "V是二维时变薛定谔方程中的势函数。"
+    },
+    "Velocity": {
+        "en": "Velocity",
+        "fr": "Vitesse",
+        "zh": "速度"
+    },
+    "Velocity-stress formulation": {
+        "en": "Velocity-stress formulation",
+        "fr": "Formulation de contrainte de vitesse",
+        "zh": "速度-应力公式"
+    },
+    "Volatility": {
+        "en": "Volatility",
+        "fr": "Volatilité",
+        "zh": "波动率"
+    },
+    "Warning: Loading default algorithms failed! Trying to load custom algorithms!": {
+        "en": "Warning: Loading default algorithms failed! Trying to load custom algorithms!",
+        "fr": "Attention: Chargement des algorithmes par défaut échoué! Essayer de charger des algorithmes personnalisés!",
+        "zh": "警告: 加载默认算法失败!试图加载自定义算法!"
+    },
+    "Warning: The number of qubits is large! Reduce qubit usage to avoid prolonged computation time or out of memory!": {
+        "en": "Warning: The number of qubits is large! Reduce qubit usage to avoid prolonged computation time or out of memory!",
+        "fr": "Attention: le nombre de qubits est grand! Réduisez l'utilisation du qubit pour éviter un temps de calcul prolongé ou la mémoire insuffisante!",
+        "zh": "警告: 量子比特的数量很大!减少量子比特的使用，以避免延长计算时间或内存不足!"
+    },
+    "Wave number": {
+        "en": "Wave number",
+        "fr": "Numéro d'onde",
+        "zh": "波数"
+    },
+    "Zero initial value": {
+        "en": "Zero initial value",
+        "fr": "Valeur initiale nulle",
+        "zh": "初始值为零"
+    },
+    "a is the amplitude for -ImW in the 2D time-dependent Schrödinger equation.": {
+        "en": "a is the amplitude for -ImW in the 2D time-dependent Schrödinger equation.",
+        "fr": "a est l'amplitude pour-ImW dans l'équation de Schrödinger 2D dépendante du temps.",
+        "zh": "a是二维时间相关薛定谔方程中-ImW的振幅。"
+    },
+    "a is the coefficient of the backward heat equation, which determines the speed of heat diffusion. It requires a > 0.": {
+        "en": "a is the coefficient of the backward heat equation, which determines the speed of heat diffusion. It requires a > 0.",
+        "fr": "a est le coefficient de l'équation de chaleur arrière, qui détermine la vitesse de diffusion de la chaleur. Il faut un>0.",
+        "zh": "a是向后热方程的系数，它决定了热扩散的速度。需要满足a>0。"
+    },
+    "a is the coefficient of the heat equation, which determines the speed of heat diffusion. It requires a > 0.": {
+        "en": "a is the coefficient of the heat equation, which determines the speed of heat diffusion. It requires a > 0.",
+        "fr": "a est le coefficient de l'équation de la chaleur, qui détermine la vitesse de diffusion de la chaleur. Il exige a > 0.",
+        "zh": "a 为热方程的扩散系数，决定了热量的扩散速度。要求 a>0。"
+    },
+    "a is the mean reversion rate of the Ornstein-Uhlenbeck process, which controls the speed of mean reversion.": {
+        "en": "a is the mean reversion rate of the Ornstein-Uhlenbeck process, which controls the speed of mean reversion.",
+        "fr": "a est le taux de réversion moyen du processus d'Ornstein-Uhlenbeck, qui contrôle la vitesse de réversion moyenne.",
+        "zh": "a为ornstein-uhlenbeck过程的均值回归率，它控制均值回归的速度。"
+    },
+    "a is the velocity of the advection equation, which determines the speed of wave propagation. The upwind scheme is related to the sign of a.": {
+        "en": "a is the velocity of the advection equation, which determines the speed of wave propagation. The upwind scheme is related to the sign of a.",
+        "fr": "a est la vitesse de l'équation d'advection, qui détermine la vitesse de propagation de l'onde. Le schéma amont est lié au signe de a.",
+        "zh": "a 为对流方程的速度，决定了波的传播速度。迎风格式与 a 的正负相关。"
+    },
+    "a1 is the coefficient of the backward heat equation, which determines the speed of heat diffusion in x dimension. It requires a1 > 0.": {
+        "en": "a1 is the coefficient of the backward heat equation, which determines the speed of heat diffusion in x dimension. It requires a1 > 0.",
+        "fr": "A1 est le coefficient de l'équation de chaleur vers l'arrière, qui détermine la vitesse de diffusion de la chaleur dans la dimension x. Il faut a1 >0.",
+        "zh": "a1是2D向后热方程的系数，它决定了x维度上的热扩散速度。需要满足a1>0。"
+    },
+    "a1 is the coefficient of the heat equation, which determines the speed of heat diffusion in x dimension. It requires a1 > 0.": {
+        "en": "a1 is the coefficient of the heat equation, which determines the speed of heat diffusion in x dimension. It requires a1 > 0.",
+        "fr": "A1 est le coefficient de l'équation de la chaleur, qui détermine la vitesse de diffusion de la chaleur en dimension x. Il faut a1 >0.",
+        "zh": "a1是2D热方程的系数，它决定了x维度上的热扩散速度。要求a1>0。"
+    },
+    "a2 is the coefficient of the backward heat equation, which determines the speed of heat diffusion in y dimension. It requires a2 > 0.": {
+        "en": "a2 is the coefficient of the backward heat equation, which determines the speed of heat diffusion in y dimension. It requires a2 > 0.",
+        "fr": "A2 est le coefficient de l'équation de chaleur arrière, qui détermine la vitesse de diffusion de la chaleur dans la dimension y. Il faut a2 >0.",
+        "zh": "a2是2D向后热方程的系数，它决定了y维的热扩散速度。要求a2>0。"
+    },
+    "a2 is the coefficient of the heat equation, which determines the speed of heat diffusion in y dimension. It requires a2 > 0.": {
+        "en": "a2 is the coefficient of the heat equation, which determines the speed of heat diffusion in y dimension. It requires a2 > 0.",
+        "fr": "A2 est le coefficient de l'équation de la chaleur, qui détermine la vitesse de diffusion de la chaleur dans la dimension y. Il faut a2 >0.",
+        "zh": "a2是2D热方程的系数，其确定y维度上的热扩散速度。要求a2>0。"
+    },
+    "b": {
+        "en": "b",
+        "fr": "B",
+        "zh": "b"
+    },
+    "b is the absorbing boundary in the 2D time-dependent Schrödinger equation.": {
+        "en": "b is the absorbing boundary in the 2D time-dependent Schrödinger equation.",
+        "fr": "b est la limite d'absorption dans l'équation de Schrödinger 2D dépendante du temps.",
+        "zh": "b是二维时变薛定谔方程中的吸收边界。"
+    },
+    "c": {
+        "en": "c",
+        "fr": "C",
+        "zh": "c"
+    },
+    "dt is the time step, which controls the precision of the time discretization.": {
+        "en": "dt is the time step, which controls the precision of the time discretization.",
+        "fr": "dt est le pas de temps, qui contrôle la précision de la discrétisation du temps.",
+        "zh": "dt是时间步长，它控制时间离散化的精度。"
+    },
+    "dt is the time step, which determines the time discretization accuracy of the Trotter method.": {
+        "en": "dt is the time step, which determines the time discretization accuracy of the Trotter method.",
+        "fr": "dt est le pas de temps, qui détermine la précision de discrétisation temporelle de la méthode de Trotter.",
+        "zh": "dt 为时间步长，决定了 Trotter 方法的时间离散化精度。"
+    },
+    "dt specifies the time step size, which controls the precision of time discretization. If dt is set to 0, the program will run directly to the final time T, rather than executing T//dt time steps.": {
+        "en": "dt specifies the time step size, which controls the precision of time discretization. If dt is set to 0, the program will run directly to the final time T, rather than executing T//dt time steps.",
+        "fr": "dt spécifie la taille du pas de temps, qui contrôle la précision de la discrétisation du temps. Si dt est mis à 0, le programme s'exécutera directement à l'heure finale T, plutôt que d'exécuter des étapes de temps T // dt.",
+        "zh": "dt指定时间步长，用于控制时间离散化的精度。如果dt设置为0，程序将直接运行到最终时间T，而不是执行T // dt时间步。"
+    },
+    "f is the constant source term of the heat equation": {
+        "en": "f is the constant source term of the heat equation",
+        "fr": "f est le terme source constant de l'équation de chaleur",
+        "zh": "f是热方程的源项（常数）"
+    },
+    "f(u)": {
+        "en": "f(u)",
+        "fr": "f(u)",
+        "zh": "f(u)"
+    },
+    "f(x)": {
+        "en": "f(x)",
+        "fr": "f(x)",
+        "zh": "f(x)"
+    },
+    "f(x) is the initial function of velocity v. ": {
+        "en": "f(x) is the initial function of velocity v. ",
+        "fr": "f(x) est la fonction initiale de la vitesse v.",
+        "zh": "f(x) 是速度v的初始函数。"
+    },
+    "f(x) is the initial function. ": {
+        "en": "f(x) is the initial function. ",
+        "fr": "f(x) est la fonction initiale.",
+        "zh": "f(x) 是初始函数。"
+    },
+    "f(x) is the source term function of the heat equation, which determines distribution of heat source.": {
+        "en": "f(x) is the source term function of the heat equation, which determines distribution of heat source.",
+        "fr": "f(x) est la fonction du terme source de l'équation de la chaleur, qui détermine la distribution de la source de chaleur.",
+        "zh": "f(x) 是热方程的源项函数，它决定了热源的分布。"
+    },
+    "f(x, y) is the initial function of velocity v1. ": {
+        "en": "f(x, y) is the initial function of velocity v1. ",
+        "fr": "f(x, y) est la fonction initiale de la vitesse v1.",
+        "zh": "f(x，y) 是速度v1的初始函数。"
+    },
+    "f(x, y) is the initial function. ": {
+        "en": "f(x, y) is the initial function. ",
+        "fr": "f(x, y) est la fonction initiale.",
+        "zh": "f(x，y) 是初始函数。"
+    },
+    "g(x) is the initial function of stress σ. ": {
+        "en": "g(x) is the initial function of stress σ. ",
+        "fr": "g(x) est la fonction initiale de la contrainte σ.",
+        "zh": "g(x) 是应力 σ 的初始函数。"
+    },
+    "g(x, y)": {
+        "en": "g(x, y)",
+        "fr": "g(x, y)",
+        "zh": "g(x, y)"
+    },
+    "g(x, y) is the initial function of stress σ11. ": {
+        "en": "g(x, y) is the initial function of stress σ11. ",
+        "fr": "g(x, y) est la fonction initiale de la contrainte σ11.",
+        "zh": "g(x，y) 是应力 σ11的初始函数。"
+    },
+    "g1": {
+        "en": "g1",
+        "fr": "g1",
+        "zh": "g1"
+    },
+    "g1(t)": {
+        "en": "g1(t)",
+        "fr": "g1 (t)",
+        "zh": "g1(t)"
+    },
+    "g2": {
+        "en": "g2",
+        "fr": "g2",
+        "zh": "g2"
+    },
+    "g2(t)": {
+        "en": "g2(t)",
+        "fr": "g2 (t)",
+        "zh": "g2(t)"
+    },
+    "g_1 is a constant, which determines the value of derivative on the left boundary.": {
+        "en": "g_1 is a constant, which determines the value of derivative on the left boundary.",
+        "fr": "g_1 est une constante, qui détermine la valeur de la dérivée sur la limite gauche.",
+        "zh": "g_1是一个常数，它决定了左边界上的导数的值。"
+    },
+    "g_1 is a constant, which determines the value of the left boundary.": {
+        "en": "g_1 is a constant, which determines the value of the left boundary.",
+        "fr": "g_1 est une constante, qui détermine la valeur de la limite gauche.",
+        "zh": "g_1是一个常数，它决定了左边界的值。"
+    },
+    "g_1(t) is a nonhomogeneous function, which determines the value of the left boundary.": {
+        "en": "g_1(t) is a nonhomogeneous function, which determines the value of the left boundary.",
+        "fr": "g_1 (t) est une fonction non homogène, qui détermine la valeur de la limite gauche.",
+        "zh": "g_1(t) 是非齐次函数，它决定了左边界的值。"
+    },
+    "g_2 is a constant, which determines the value of derivative on the right boundary.": {
+        "en": "g_2 is a constant, which determines the value of derivative on the right boundary.",
+        "fr": "g_2 est une constante, qui détermine la valeur de la dérivée sur la frontière droite.",
+        "zh": "g_2是一个常数，它决定了右边界上的导数的值。"
+    },
+    "g_2 is a constant, which determines the value of the right boundary.": {
+        "en": "g_2 is a constant, which determines the value of the right boundary.",
+        "fr": "g_2 est une constante, qui détermine la valeur de la limite de droite.",
+        "zh": "g_2是一个常数，它决定了右边界的值。"
+    },
+    "g_2(t) is a nonhomogeneous function, which determines the value of the right boundary.": {
+        "en": "g_2(t) is a nonhomogeneous function, which determines the value of the right boundary.",
+        "fr": "g_2 (t) est une fonction non homogène, qui détermine la valeur de la limite droite.",
+        "zh": "g_2(t) 是非齐次函数，它决定了右边界的值。"
+    },
+    "k is the wave number.": {
+        "en": "k is the wave number.",
+        "fr": "k est le nombre d'onde.",
+        "zh": "k是波数。"
+    },
+    "na (which can take multiple values) specifies the number of ancilla qubits, governing the discretization accuracy of the parameter p in the Schrödingerization method.": {
+        "en": "na (which can take multiple values) specifies the number of ancilla qubits, governing the discretization accuracy of the parameter p in the Schrödingerization method.",
+        "fr": "na (qui peut prendre plusieurs valeurs) spécifie le nombre de qubits ancilla, régissant la précision de discrétisation du paramètre p dans la méthode de Schrödingerization.",
+        "zh": "na (可以取多个值) 指定辅助量子位的数量，控制schr ö dingerization方法中参数p的离散化精度。"
+    },
+    "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.": {
+        "en": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+        "fr": "nx (qui peut prendre plusieurs valeurs) spécifie le nombre de qubits spatiaux, en contrôlant la précision de la discrétisation spatiale.",
+        "zh": "nx (可以采用多个值) 指定空间量子位的数量，从而控制空间离散化的精度。"
+    },
+    "p is truncated in [-pi*R, pi*R], which is the domain of the parameter p in the Schrödingerization method.": {
+        "en": "p is truncated in [-pi*R, pi*R], which is the domain of the parameter p in the Schrödingerization method.",
+        "fr": "p est tronqué en [-pi * R, pi * R], qui est le domaine du paramètre p dans la méthode de Schrödingerization.",
+        "zh": "p的截断区域为 [-pi * R，pi * R]，这是薛定谔化方法中参数p的取值区域。"
+    },
+    "r is the risk-free interest rate of the Black Scholes equation, which represents the annualized return of risk-free assets.": {
+        "en": "r is the risk-free interest rate of the Black Scholes equation, which represents the annualized return of risk-free assets.",
+        "fr": "r est le taux d'intérêt sans risque de l'équation de Black-Scholes, qui représente le rendement annuelisé des actifs sans risque.",
+        "zh": "r 为无风险利率，表示无风险资产的年化收益率。"
+    },
+    "r is the volatility of the Ornstein-Uhlenbeck process, which controls the speed of randomness.": {
+        "en": "r is the volatility of the Ornstein-Uhlenbeck process, which controls the speed of randomness.",
+        "fr": "r est la volatilité du processus Ornstein-Uhlenbeck, qui contrôle la vitesse du hasard.",
+        "zh": "r是OU过程的波动率，它控制着随机性的速度。"
+    },
+    "u0(x) is the initial function. ": {
+        "en": "u0(x) is the initial function. ",
+        "fr": "u0(x) est la fonction initiale.",
+        "zh": "u0(x) 是初始函数。"
+    },
+    "u0(x, y)": {
+        "en": "u0(x, y)"
+    },
+    "u0(x, y) is the initial function. ": {
+        "en": "u0(x, y) is the initial function. ",
+        "fr": "u0(x, y) est la fonction initiale.",
+        "zh": "u0(x，y) 是初始函数。"
+    },
+    "u_0(x, y) is the initial function. ": {
+        "en": "u_0(x, y) is the initial function. ",
+        "fr": "u_0(x, y) est la fonction initiale.",
+        "zh": "u_0(x，y) 是初始函数。"
+    },
+    "ul specifies the left value of the Dirichlet boundary condition.": {
+        "en": "ul specifies the left value of the Dirichlet boundary condition.",
+        "fr": "ul spécifie la valeur de gauche de la condition limite de Dirichlet.",
+        "zh": "ul指定Dirichlet边界条件的左值。"
+    },
+    "ul specifies the left value of the Neumann boundary condition.": {
+        "en": "ul specifies the left value of the Neumann boundary condition.",
+        "fr": "ul spécifie la valeur gauche de la condition aux limites de Neumann.",
+        "zh": "ul指定Neumann边界条件的左值。"
+    },
+    "ur specifies the right value of the Dirichlet boundary condition.": {
+        "en": "ur specifies the right value of the Dirichlet boundary condition.",
+        "fr": "ur spécifie la valeur de droite de la condition aux limites de Dirichlet.",
+        "zh": "ur指定Dirichlet边界条件的右值。"
+    },
+    "ur specifies the right value of the Neumann boundary condition.": {
+        "en": "ur specifies the right value of the Neumann boundary condition.",
+        "fr": "ur spécifie la valeur droite de la condition aux limites de Neumann.",
+        "zh": "ur指定Neumann边界条件的右值。"
+    },
+    "v is the velocity of the reduced Maxwell equation, which controls the speed of wave propagation.": {
+        "en": "v is the velocity of the reduced Maxwell equation, which controls the speed of wave propagation.",
+        "fr": "v est la vitesse de la équation de Maxwell réduite, qui contrôle la vitesse de propagation des ondes.",
+        "zh": "v是简化麦克斯韦方程中的波速，控制波传播的速度。"
+    },
+    "v0(x) is the initial function of velocity v. ": {
+        "en": "v0(x) is the initial function of velocity v. ",
+        "fr": "v0(x) est la fonction initiale de la vitesse v.",
+        "zh": "v0(x) 是速度v的初始函数。"
+    },
+    "v0(x, y) is the initial function of velocity v1. ": {
+        "en": "v0(x, y) is the initial function of velocity v1. ",
+        "fr": "v0(x, y) est la fonction initiale de la vitesse v1.",
+        "zh": "v0(x，y) 是速度v1的初始函数。"
+    },
+    "x-axis Diffusion coefficient": {
+        "en": "x-axis Diffusion coefficient",
+        "fr": "Coefficient de diffusion de l'axe x",
+        "zh": "X轴扩散系数"
+    },
+    "x0 is the initial value of the Ornstein-Uhlenbeck process.": {
+        "en": "x0 is the initial value of the Ornstein-Uhlenbeck process.",
+        "fr": "X0 est la valeur initiale du processus d'Ornstein-Uhlenbeck.",
+        "zh": "x0是OU过程的初始值。"
+    },
+    "y-axis Diffusion coefficient": {
+        "en": "y-axis Diffusion coefficient",
+        "fr": "Axe des y Coefficient de diffusion",
+        "zh": "Y轴扩散系数"
+    },
+    "ε is the average free path in the multiscale transport equation, and ε << 1.": {
+        "en": "ε is the average free path in the multiscale transport equation, and ε << 1.",
+        "fr": "ε est le chemin libre moyen dans l'équation de transport multi-échelle, et ε << 1.",
+        "zh": "ε是多尺度输运方程中的平均自由程，且ε << 1。"
+    },
+    "ε is the small scale parameter in the multiscale elliptic equation, and ε << 1.": {
+        "en": "ε is the small scale parameter in the multiscale elliptic equation, and ε << 1.",
+        "fr": "ε est le paramètre de petite échelle dans l'équation elliptique multi-échelle, et ε << 1.",
+        "zh": "ε是多尺度椭圆方程中的小尺度参数，且ε<<1。"
+    },
+    "λ is the first Lamé coefficient of the elastic wave equation.": {
+        "en": "λ is the first Lamé coefficient of the elastic wave equation.",
+        "fr": "λ est le premier coefficient de Lamé de l'équation de l'onde élastique.",
+        "zh": "λ 为弹性波方程的第一拉梅系数。"
+    },
+    "μ is the second Lamé coefficient of the elastic wave equation.": {
+        "en": "μ is the second Lamé coefficient of the elastic wave equation.",
+        "fr": "μ est le deuxième coefficient de Lamé de l'équation de l'onde élastique.",
+        "zh": "μ 为弹性波方程的第二拉梅系数。"
+    },
+    "ρ is the density of the medium in the elastic wave equation, which affects the speed of wave propagation.": {
+        "en": "ρ is the density of the medium in the elastic wave equation, which affects the speed of wave propagation.",
+        "fr": "ρ est la densité du milieu dans l'équation de l'onde élastique, qui affecte la vitesse de propagation de l'onde.",
+        "zh": "ρ 为弹性波方程的介质密度，影响波的传播速度。"
+    },
+    "σ is the volatility of the Black Scholes equation, which represents the standard deviation of stock price changes.": {
+        "en": "σ is the volatility of the Black Scholes equation, which represents the standard deviation of stock price changes.",
+        "fr": "σ est la volatilité de l'équation de Black-Scholes, qui représente l'écart type des variations du prix des actions.",
+        "zh": "σ 为波动率，表示股票价格变动的标准差。"
+    },
+    "σ0(x) is the initial function of stress sigma. ": {
+        "en": "σ0(x) is the initial function of stress sigma. ",
+        "fr": "σ0 (x) est la fonction initiale de la contrainte sigma.",
+        "zh": "σ0 (x) 是应力 σ 的初始函数。"
+    },
+    "σ0(x, y) is the initial function of stress σ11. ": {
+        "en": "σ0(x, y) is the initial function of stress σ11. ",
+        "fr": "σ0 (x, y) est la fonction initiale de la contrainte σ11.",
+        "zh": "σ0 (x，y) 是应力 σ11的初始函数。"
+    },
+    "σA": {
+        "en": "σA"
+    },
+    "σA is the absorption coefficient in the multiscale transport equation.": {
+        "en": "σA is the absorption coefficient in the multiscale transport equation.",
+        "fr": "σA est le coefficient d'absorption dans l'équation de transport multi-échelle.",
+        "zh": "σA是多尺度输运方程中的吸收系数。"
+    },
+    "σS is the scattering coefficient in the multiscale transport equation.": {
+        "en": "σS is the scattering coefficient in the multiscale transport equation.",
+        "fr": "σS est le coefficient de diffusion dans l'équation de transport multi-échelle.",
+        "zh": "σS是多尺度输运方程中的散射系数。"
+    },
+    "ψ0(x) is the initial function. ": {
+        "en": "ψ0(x) is the initial function. ",
+        "fr": "ψ0(x) est la fonction initiale.",
+        "zh": "Ψ0(x) 是初始函数。"
+    },
+    "右边界值": {
+        "en": "右边界值",
+        "fr": "右边界",
+        "zh": "右边界值"
+    }
+}

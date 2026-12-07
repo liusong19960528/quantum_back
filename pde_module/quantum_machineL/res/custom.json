@@ -1,0 +1,303 @@
+{
+    "parameters": {
+        "type": "custom",
+        "params": [
+            {
+                "itemType": "QuantumInput",
+                "moduleType": "Input",
+                "params": [
+                    {
+                        "name": "n_qubits",
+                        "value": "4",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "batch_size",
+                        "value": "2",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "AmplitudeEmbedding",
+                "moduleType": "Embedding templates",
+                "params": [
+                    {
+                        "name": "normalize",
+                        "value": "True",
+                        "operateType": "",
+                        "regex": "",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "AngleEmbedding",
+                "moduleType": "Embedding templates",
+                "params": [
+                    {
+                        "name": "rotation",
+                        "value": "Y",
+                        "operateType": "combox",
+                        "regex": "",
+                        "operateIcon": "",
+                        "menuList": [
+                            "X",
+                            "Y",
+                            "Z"
+                        ]
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "BasisEmbedding",
+                "moduleType": "Embedding templates",
+                "params": [
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "IQPEmbedding",
+                "moduleType": "Embedding templates",
+                "params": [
+                    {
+                        "name": "n_repeats",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "QAOAEmbedding",
+                "moduleType": "Embedding templates",
+                "params": [
+                    {
+                        "name": "local_field",
+                        "value": "X",
+                        "operateType": "combox",
+                        "regex": "",
+                        "operateIcon": "",
+                        "menuList": [
+                            "X",
+                            "Y",
+                            "Z"
+                        ]
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "StronglyEntanglingLayers",
+                "moduleType": "Layer templates",
+                "params": [
+                    {
+                        "name": "n_layers",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "BasicEntanglerLayers",
+                "moduleType": "Layer templates",
+                "params": [
+                    {
+                        "name": "n_layers",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "RandomLayers",
+                "moduleType": "Layer templates",
+                "params": [
+                    {
+                        "name": "ratio_imprim",
+                        "value": "0.3",
+                        "operateType": "",
+                        "regex": "^(0(\\.\\d+)?|1(\\.0+)?)$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "n_layers",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "SimplifiedTwoDesign",
+                "moduleType": "Layer templates",
+                "params": [
+                    {
+                        "name": "n_layers",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    },
+                    {
+                        "name": "repeat_times",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "ExpvalMeasurement",
+                "moduleType": "Measurement",
+                "params": [
+                    {
+                        "name": "measure_type",
+                        "value": "PauliX",
+                        "operateType": "combox",
+                        "regex": "",
+                        "operateIcon": "",
+                        "menuList": [
+                            "PauliX",
+                            "PauliY",
+                            "PauliX"
+                        ]
+                    },
+                    {
+                        "name": "measure_qubit",
+                        "value": "1",
+                        "operateType": "textInput",
+                        "regex": "^[1-9]\\d*$",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            },
+            {
+                "itemType": "ProbMeasurement",
+                "moduleType": "Measurement",
+                "params": [
+                    {
+                        "name": "measure_qubit",
+                        "value": "1",
+                        "operateType": "",
+                        "regex": "",
+                        "operateIcon": "",
+                        "menuList": []
+                    }
+                ],
+                "x": 0,
+                "y": 0
+            }
+        ]
+    },
+    "code_file_path_list": [
+        "C:/Users/admin/Desktop\\1.0\\custom\\dynamic_quantum_nn.py"
+    ],
+    "timestamp": 1754875369.662203
+}

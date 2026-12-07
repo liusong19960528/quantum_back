@@ -1,0 +1,95 @@
+<RCC>
+    <qresource prefix="/">       
+        <file>image/add.png</file>
+        <file>image/add2.png</file>
+        <file>image/Amplitude.png</file>
+        <file>image/Angle.png</file>
+        <file>image/Antiderivative operator.png</file>
+        <file>image/background.png</file>
+        <file>image/barlogo.png</file>
+        <file>image/barlogo2.png</file>
+        <file>image/BasicEntangler.png</file>
+        <file>image/BasicEntangler0.png</file>
+        <file>image/Basis.png</file>
+        <file>image/close.png</file>
+        <file>image/close2.png</file>
+        <file>image/copy.png</file>
+        <file>image/CVNeuralNet.png</file>
+        <file>image/CVNeuralNet0.png</file>
+        <file>image/Diffusion-reaction (D-R) System.png</file>
+        <file>image/Displacement.png</file>
+        <file>image/dpush.png</file>
+        <file>image/edit.png</file>
+        <file>image/emptysetting.png</file>
+        <file>image/error.png</file>
+        <file>image/ExpvalMeasurement.png</file>
+        <file>image/fileOperate.png</file>
+        <file>image/Homogeneous ODE.png</file>
+        <file>image/icon-app@2x.png</file>
+        <file>image/icon-daima@2x.png</file>
+        <file>image/icon-folder@2x.png</file>
+        <file>image/icon-refresh@2x.png</file>
+        <file>image/icon-jieguo@2x.png</file>
+        <file>image/icon-json@2x.png</file>
+        <file>image/icon-text@2x.png</file>
+        <file>image/icon-Markdown@2x.png</file>
+        <file>image/icon-pdf@2x.png</file>
+        <file>image/icon-folder-white@2x.png</file>
+        <file>image/icon-picture@2x.png</file>
+        <file>image/icon-python@2x.png</file>
+        <file>image/icon-run@2x.png</file>
+        <file>image/icon-stop@2x.png</file>
+        <file>image/icon-unknown@2x.png</file>
+        <file>image/input.png</file>
+        <file>image/IQP.png</file>
+        <file>image/IQP0.png</file>
+        <file>image/logo.png</file>
+        <file>image/Nonlinear ODE.png</file>
+        <file>image/Advection.png</file>
+        <file>image/Burgers.png</file>
+        <file>image/Heat.png</file>
+        <file>image/openFile.png</file>
+        <file>image/ProbMeasurement.png</file>
+        <file>image/QAOA.png</file>
+        <file>image/QAOA0.png</file>
+        <file>image/Random.png</file>
+        <file>image/Random0.png</file>
+        <file>image/redo.png</file>
+        <file>image/replace.png</file>
+        <file>image/rpush.png</file>
+        <file>image/select.png</file>
+        <file>image/selected.png</file>
+        <file>image/SimplifiedTwo.png</file>
+        <file>image/SimplifiedTwo0.png</file>
+        <file>image/Squeezing.png</file>
+        <file>image/StronglyEntan.png</file>
+        <file>image/StronglyEntan0.png</file>
+        <file>image/success.png</file>
+        <file>image/table.png</file>
+        <file>image/tips@2x.png</file>
+        <file>image/undo.png</file>
+        <file>image/unSelected.png</file>
+        <file>image/worning.png</file>
+        <file alias="UI/main.qml">../UI/main.qml</file>
+        <file alias="UI/menu/CustomMessageTip.qml">../UI/menu/CustomMessageTip.qml</file>
+        <file alias="UI/menu/MachineLConfig.qml">../UI/menu/MachineLConfig.qml</file>
+        <file alias="UI/menu/CustomMenu.qml">../UI/menu/CustomMenu.qml</file>
+        <file alias="UI/menu/BaseFlickable.qml">../UI/menu/BaseFlickable.qml</file>
+        <file alias="UI/menu/CreateTaskDialog.qml">../UI/menu/CreateTaskDialog.qml</file>
+        <file alias="UI/menu/ParamInfo.qml">../UI/menu/ParamInfo.qml</file>
+        <file alias="UI/menu/TaskNotExistDialog.qml">../UI/menu/TaskNotExistDialog.qml</file>
+        <file alias="UI/component/Header.qml">../UI/component/Header.qml</file>
+        <file alias="UI/component/LeftParam.qml">../UI/component/LeftParam.qml</file>
+        <file alias="UI/component/MidOperte.qml">../UI/component/MidOperte.qml</file>
+        <file alias="UI/component/RightPyCode.qml">../UI/component/RightPyCode.qml</file>
+        <file alias="UI/component/TemplateCanvas.qml">../UI/component/TemplateCanvas.qml</file>
+        <file alias="UI/component/CustomCanvas.qml">../UI/component/CustomCanvas.qml</file>
+        <file alias="UI/component/FileCanvas.qml">../UI/component/FileCanvas.qml</file>
+        <file alias="UI/component/ConsolePanel.qml">../UI/component/ConsolePanel.qml</file>
+        <file alias="UI/menu/BaseDialog.qml">../UI/menu/BaseDialog.qml</file>
+        <file alias="UI/common/VerticalScrollBar.qml">../UI/common/VerticalScrollBar.qml</file>
+        <file alias="UI/common/HorizontalScrollBar.qml">../UI/common/HorizontalScrollBar.qml</file>
+        <file alias="UI/common/qmldir">../UI/common/qmldir</file>
+        <file alias="UI/common/LanguageManager.qml">../UI/common/LanguageManager.qml</file>
+    </qresource>
+</RCC>

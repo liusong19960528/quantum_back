@@ -1,0 +1,16 @@
+version 3.0
+
+// a basic cQASM example 
+
+/*This is an example 
+        creating one of the Bell states */
+
+qubit[2] q
+bit[2] b
+
+init q[0:1]
+
+H q[0]
+CNOT q[0], q[1]
+
+b[0,1] = measure q[0,1]

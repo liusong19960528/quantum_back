@@ -1,0 +1,30 @@
+{
+  "name": "cpflow",
+  "description": "Continuous-Parameter Flow based synthesis",
+  "default_config": {
+    "ansatz_type": "layered",
+    "depth": 20,
+    "topology": "ring",
+    "rotation_gates": "xyz",
+    
+    "penalty_type": "linear",
+    "penalty_strength": 0.00055,
+    "penalty_xmax": 1.5707963267948966,
+    "penalty_ymax": 2.0,
+    "penalty_plato_0": 0.05,
+    "penalty_plato_1": 0.05,
+    "penalty_plato_2": 0.05,
+    
+    "projection_threshold": 0.2,
+    "entry_threshold": 0.001,
+    
+    "stage1_learning_rate": 0.1,
+    "stage1_iterations": 2000,
+    "stage2_learning_rate": 0.01,
+    "stage2_iterations": 5000,
+    
+    "num_samples": 100,
+    "target_loss": 1e-6
+  }
+}
+

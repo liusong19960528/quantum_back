@@ -1,0 +1,797 @@
+{
+    "data": [
+        {
+            "type": "equation",
+            "options": [
+                {
+                    "boundaryCondition": [
+                        {
+                            "latex": "$u(0, t) = 0, u(L, t) = 0$",
+                            "name": "Dirichlet boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_dirichlet"
+                        },
+                        {
+                            "latex": "$u(0, t) = u(L, t)$",
+                            "name": "Periodic boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_periodic"
+                        },
+                        {
+                            "latex": "$u(0, t) = g_1, u(L, t) = g_2$",
+                            "name": "Constant Dirichlet boundary",
+                            "par_fix": [
+                                {
+                                    "description": "Left boundary",
+                                    "help": "g_1 is a constant, which determines the value of the left boundary.",
+                                    "name": "g1",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Right boundary",
+                                    "help": "g_2 is a constant, which determines the value of the right boundary.",
+                                    "name": "g2",
+                                    "value": "0"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "boundaryCondition_constantDirichlet"
+                        },
+                        {
+                            "latex": "$u(0, t) = g_1(t), u(L, t) = g_2(t)$",
+                            "name": "Nonhomogeneous Dirichlet boundary",
+                            "par_fix": [],
+                            "par_func": [
+                                {
+                                    "description": "Left boundary",
+                                    "help": "g_1(t) is a nonhomogeneous function, which determines the value of the left boundary.",
+                                    "latex": "$g_1(t) = b \\sin(t)$",
+                                    "name": "g1(t)",
+                                    "par": [
+                                        {
+                                            "name": "b",
+                                            "value": "1"
+                                        }
+                                    ],
+                                    "value": "b * sin(t)"
+                                },
+                                {
+                                    "description": "Right boundary",
+                                    "help": "g_2(t) is a nonhomogeneous function, which determines the value of the right boundary.",
+                                    "latex": "$g_2(t) = c \\sin(t)$",
+                                    "name": "g2(t)",
+                                    "par": [
+                                        {
+                                            "name": "c",
+                                            "value": "1"
+                                        }
+                                    ],
+                                    "value": "c * sin(t)"
+                                }
+                            ],
+                            "type": "boundaryCondition_nonhomogeneousDirichlet"
+                        },
+                        {
+                            "latex": "$\\frac{\\partial u}{\\partial x}(0, t) = g_1, \\frac{\\partial u}{\\partial x}(L, t) = g_2$",
+                            "name": "Constant Neumann boundary",
+                            "par_fix": [
+                                {
+                                    "description": "Left boundary",
+                                    "help": "g_1 is a constant, which determines the value of derivative on the left boundary.",
+                                    "name": "g1",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Right boundary",
+                                    "help": "g_2 is a constant, which determines the value of derivative on the right boundary.",
+                                    "name": "g2",
+                                    "value": "0"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "boundaryCondition_constantNeumann"
+                        },
+                        {
+                            "latex": "$A_1 u(0,t) + B_1 \\frac{\\partial u}{\\partial x}(0, t) = C_1, A_2 u(L,t) + B_2 \\frac{\\partial u}{\\partial x}(L, t) = C_2$",
+                            "name": "Constant Robin boundary",
+                            "par_fix": [
+                                {
+                                    "description": "Left boundary",
+                                    "help": "A_1 is a constant, which determines the first parameter of left Robin boundary.",
+                                    "name": "A1",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Left boundary",
+                                    "help": "B_1 is a constant, which determines the second parameter of left Robin boundary.",
+                                    "name": "B1",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Left boundary",
+                                    "help": "C_1 is a constant, which determines the third parameter of left Robin boundary.",
+                                    "name": "C1",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Right boundary",
+                                    "help": "A_2 is a constant, which determines the first parameter of right Robin boundary.",
+                                    "name": "A2",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Right boundary",
+                                    "help": "B_2 is a constant, which determines the second parameter of right Robin boundary.",
+                                    "name": "B2",
+                                    "value": "0"
+                                },
+                                {
+                                    "description": "Right boundary",
+                                    "help": "C_2 is a constant, which determines the third parameter of right Robin boundary.",
+                                    "name": "C2",
+                                    "value": "0"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "boundaryCondition_constantRobin"
+                        }
+                    ],
+                    "discreteFormat": [
+                        {
+                            "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x} (u_{i}^{n} - u_{i-1}^{n}), a > 0$",
+                            "name": "Upwind scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_upwind"
+                        },
+                        {
+                            "latex": "$\\Delta u_{i} \\approx a \\frac{\\Delta t}{2\\Delta x} (u_{i+1}^{n} - u_{i-1}^{n})$",
+                            "name": "Central difference scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_central"
+                        }
+                    ],
+                    "equation": {
+                        "boundaryCondition": "boundaryCondition_dirichlet",
+                        "discreteFormat": "discreteFormat_central",
+                        "hamiltonian": "hamiltonian_original",
+                        "initialCondition": "initialCondition_sin",
+                        "latex": "$\\frac{\\partial u}{\\partial t} = a \\frac{\\partial^2 u}{\\partial x^2} + f(x)$",
+                        "name": "1D Heat equation",
+                        "par_fix": [
+                            {
+                                "description": "Diffusion coefficient",
+                                "help": "a is the coefficient of the heat equation, which determines the speed of heat diffusion. It requires a > 0.",
+                                "name": "a",
+                                "value": "0.1"
+                            },
+                            {
+                                "description": "Computational domain length",
+                                "help": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                                "name": "L",
+                                "value": "18"
+                            },
+                            {
+                                "description": "Final time",
+                                "help": "T is the final time of the simulation.",
+                                "name": "T",
+                                "value": "1"
+                            }
+                        ],
+                        "par_func": [
+                            {
+                                "description": "Source term function",
+                                "help": "f(x) is the source term function of the heat equation, which determines distribution of heat source.",
+                                "latex": "$f(x) = b \\sin(x)$",
+                                "name": "f(x)",
+                                "par": [
+                                    {
+                                        "name": "b",
+                                        "value": "1"
+                                    }
+                                ],
+                                "value": "b * sin(x)"
+                            }
+                        ],
+                        "type": "equation_heat"
+                    },
+                    "hamiltonian": [
+                        {
+                            "description": "Preprocessing",
+                            "help": "Some equations need to be transformed into a better formulation. For details, see the documentation",
+                            "latex": "$H = -a \\hat{\\eta} \\otimes \\hat{p}^2 \\approx D_{\\eta} \\otimes (D^{\\pm})^2$",
+                            "name": "No pre-processing is required",
+                            "type": "hamiltonian_original",
+                            "derivative": [
+                                {
+                                    "parameter_indicator": "11",
+                                    "parameter_coefficient": "a"
+                                }
+                            ]
+                        }
+                    ],
+                    "initialCondition": [
+                        {
+                            "latex": "$u(x, 0) = \\sin(2\\pi x / L)$",
+                            "name": "Sine function",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_sin"
+                        },
+                        {
+                            "latex": "$u(x, 0) = 0, \\ x\\in [0, L/2), \\quad u(x, 0) = 1, \\ x\\in [L/2, L]$",
+                            "name": "Discontinuous function",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_discontinuous"
+                        }
+                    ],
+                    "type": "heat"
+                },
+                {
+                    "boundaryCondition": [
+                        {
+                            "latex": "$u(0, t) = g_1, u(L, t) = g_2$",
+                            "name": "Constant Dirichlet boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_dirichlet"
+                        },
+                        {
+                            "latex": "$u(0, t) = u(L, t)$",
+                            "name": "Periodic boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_periodic"
+                        }
+                    ],
+                    "discreteFormat": [
+                        {
+                            "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x^2} (u_{i+1}^{n} - 2u_{i}^{n} + u_{i-1}^{n})$",
+                            "name": "Central difference scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_central"
+                        }
+                    ],
+                    "equation": {
+                        "boundaryCondition": "boundaryCondition_dirichlet",
+                        "discreteFormat": "discreteFormat_central",
+                        "hamiltonian": "hamiltonian_original",
+                        "initialCondition": "initialCondition_heat2d",
+                        "latex": "$\\frac{\\partial u}{\\partial t} = a_1 \\frac{\\partial^2 u}{\\partial x^2} + a_2 \\frac{\\partial^2 u}{\\partial y^2}$",
+                        "name": "2D Heat equation",
+                        "par_fix": [
+                            {
+                                "description": "x-axis Diffusion coefficient",
+                                "help": "a1 is the coefficient of the heat equation, which determines the speed of heat diffusion in x dimension. It requires a1 > 0.",
+                                "name": "a1",
+                                "value": "0.1"
+                            },
+                            {
+                                "description": "y-axis Diffusion coefficient",
+                                "help": "a2 is the coefficient of the heat equation, which determines the speed of heat diffusion in y dimension. It requires a2 > 0.",
+                                "name": "a2",
+                                "value": "0.1"
+                            },
+                            {
+                                "description": "Computational domain length",
+                                "help": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                                "name": "L",
+                                "value": "17"
+                            },
+                            {
+                                "description": "Final time",
+                                "help": "T is the final time of the simulation.",
+                                "name": "T",
+                                "value": "1"
+                            }
+                        ],
+                        "par_func": [],
+                        "type": "equation_heat2d"
+                    },
+                    "hamiltonian": [
+                        {
+                            "description": "Preprocessing",
+                            "help": "Some equations need to be transformed into a better formulation. For details, see the documentation",
+                            "latex": "$H = -\\hat{\\eta} \\otimes \\left( a_1 \\hat{p}_x^2 + a_2 \\hat{p}_y^2 \\right) \\approx D_{\\eta} \\otimes \\left((D^{\\pm})^2 \\otimes I + I \\otimes (D^{\\pm})^2 \\right)$",
+                            "name": "No pre-processing is required",
+                            "type": "hamiltonian_original",
+                            "derivative": {
+                                "1": "a",
+                                "11": "b"
+                            }
+                        }
+                    ],
+                    "initialCondition": [
+                        {
+                            "latex": "$u(x,y,0) = \\sin(\\pi x/L) \\sin(\\pi y/L)$",
+                            "name": "2D Heat equation initial value",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_heat2d"
+                        }
+                    ],
+                    "type": "heat2d"
+                },
+                {
+                    "boundaryCondition": [
+                        {
+                            "latex": "$u(0, t) = u(L, t)$",
+                            "name": "Periodic boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_periodic"
+                        },
+                        {
+                            "latex": "$u(0, t) = g_1, u(L, t) = g_2$",
+                            "name": "Constant Dirichlet boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_dirichlet"
+                        }
+                    ],
+                    "discreteFormat": [
+                        {
+                            "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x} (u_{i}^{n} - u_{i-1}^{n}), a > 0$",
+                            "name": "Upwind scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_upwind"
+                        },
+                        {
+                            "latex": "$\\Delta u_{i} \\approx a \\frac{\\Delta t}{2\\Delta x} (u_{i+1}^{n} - u_{i-1}^{n})$",
+                            "name": "Central difference scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_central"
+                        }
+                    ],
+                    "equation": {
+                        "boundaryCondition": "boundaryCondition_periodic",
+                        "discreteFormat": "discreteFormat_upwind",
+                        "hamiltonian": "hamiltonian_original",
+                        "initialCondition": "initialCondition_discontinuous",
+                        "latex": "$\\frac{\\partial u}{\\partial t} = a \\frac{\\partial u}{\\partial x}$",
+                        "name": "1D Advection equation",
+                        "par_fix": [
+                            {
+                                "description": "Velocity",
+                                "help": "a is the velocity of the advection equation, which determines the speed of wave propagation. The upwind scheme is related to the sign of a.",
+                                "name": "a",
+                                "value": "0.1"
+                            },
+                            {
+                                "description": "Computational domain length",
+                                "help": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                                "name": "L",
+                                "value": "16"
+                            },
+                            {
+                                "description": "Final time",
+                                "help": "T is the final time of the simulation. The default calculation time is [0, T].",
+                                "name": "T",
+                                "value": "1"
+                            }
+                        ],
+                        "par_func": [],
+                        "type": "equation_advection"
+                    },
+                    "hamiltonian": [
+                        {
+                            "description": "Preprocessing",
+                            "help": "Some equations need to be transformed into a better formulation. For details, see the documentation",
+                            "latex": "$H = -a \\hat{p} \\approx a D^{\\pm}/i$",
+                            "name": "No pre-processing is required",
+                            "type": "hamiltonian_original",
+                            "derivative": {
+                                "1": "a"
+                            }
+                        }
+                    ],
+                    "initialCondition": [
+                        {
+                            "latex": "$u(x, 0) = 0, \\ x\\in [0, L/2), \\quad u(x, 0) = 1, \\ x\\in [L/2, L]$",
+                            "name": "Discontinuous function",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_discontinuous"
+                        },
+                        {
+                            "latex": "$u(x, 0) = \\sin(2\\pi x / L)$",
+                            "name": "Sine function",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_sin"
+                        }
+                    ],
+                    "type": "advection"
+                },
+                {
+                    "boundaryCondition": [
+                        {
+                            "latex": "$u(x, t) = -e^{x}, \\ x \\to -\\infty, \\quad u(x, t) = -Ke^{-rt}, \\ x \\to +\\infty$",
+                            "name": "BS-European option boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_bsEuropean"
+                        }
+                    ],
+                    "discreteFormat": [
+                        {
+                            "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x^2} (u_{i+1}^{n} - 2u_{i}^{n} + u_{i-1}^{n})$",
+                            "name": "Central difference scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_central"
+                        }
+                    ],
+                    "equation": {
+                        "boundaryCondition": "boundaryCondition_bsEuropean",
+                        "discreteFormat": "discreteFormat_central",
+                        "hamiltonian": "hamiltonian_homogeneous",
+                        "initialCondition": "initialCondition_bsEuropean",
+                        "latex": "$\\frac{\\partial u}{\\partial t} = \\left( r - \\frac{\\sigma^2}{2} \\right) \\frac{\\partial u}{\\partial x} + \\frac{\\sigma^2}{2} \\frac{\\partial^2 u}{\\partial x^2} - ru$",
+                        "name": "1D Black Scholes equation",
+                        "par_fix": [
+                            {
+                                "description": "Exercise price",
+                                "help": "K is the exercise price of the Black Scholes equation, which determines the price of the stock when exercising the right.",
+                                "name": "K",
+                                "value": "30"
+                            },
+                            {
+                                "description": "Risk-free interest rate",
+                                "help": "r is the risk-free interest rate of the Black Scholes equation, which represents the annualized return of risk-free assets.",
+                                "name": "r",
+                                "value": "0.02"
+                            },
+                            {
+                                "description": "Volatility",
+                                "help": "\\sigma is the volatility of the Black Scholes equation, which represents the standard deviation of stock price changes.",
+                                "name": "sigma",
+                                "value": "0.3"
+                            },
+                            {
+                                "description": "Final time",
+                                "help": "T is the final time of the simulation. The default calculation time is [0, T].",
+                                "name": "T",
+                                "value": "1"
+                            }
+                        ],
+                        "par_func": [],
+                        "type": "equation_blackScholes"
+                    },
+                    "hamiltonian": [
+                        {
+                            "description": "Preprocessing",
+                            "help": "Since the boundary condition is u_N(t)=-Ke^(-rt), we can introduce a new variable v such that v_t=-rv, v_(N)(0)=-K.",
+                            "latex": "$H = \\hat{\\eta} \\otimes (|0\\rangle \\langle 0| \\otimes H_1 - |1\\rangle \\langle 1| \\otimes rI + X \\otimes |1\\rangle \\langle 1|^n) + I \\otimes (|0\\rangle \\langle 0| \\otimes H_2 + Y \\otimes |1\\rangle \\langle 1|^n) $",
+                            "name": "Homogeneous formulation",
+                            "type": "hamiltonian_homogeneous",
+                            "derivative": {
+                                "1": "a"
+                            }
+                        }
+                    ],
+                    "initialCondition": [
+                        {
+                            "latex": "$u(x, 0) = \\max(-K, -e^{x})$",
+                            "name": "BS-European option initial value",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_bsEuropean"
+                        }
+                    ],
+                    "type": "blackScholes"
+                },
+                {
+                    "boundaryCondition": [
+                        {
+                            "latex": "$u(0, t) = u(L, t)$",
+                            "name": "Periodic boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_periodic"
+                        }
+                    ],
+                    "discreteFormat": [
+                        {
+                            "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x^2} (u_{i+1}^{n} - 2u_{i}^{n} + u_{i-1}^{n})$",
+                            "name": "Central difference scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_central"
+                        }
+                    ],
+                    "equation": {
+                        "boundaryCondition": "boundaryCondition_periodic",
+                        "discreteFormat": "discreteFormat_central",
+                        "hamiltonian": "hamiltonian_velocity",
+                        "initialCondition": "initialCondition_elastic",
+                        "latex": "$\\rho \\frac{\\partial^2 \\mathbf{u}}{\\partial t^2} = (\\lambda + \\mu) \\nabla (\\nabla \\cdot \\mathbf{u}) + \\mu \\nabla^2 \\mathbf{u}$",
+                        "name": "1D Elastic wave equation",
+                        "par_fix": [
+                            {
+                                "description": "Density of the medium",
+                                "help": "\\rho is the density of the medium in the elastic wave equation, which affects the speed of wave propagation.",
+                                "name": "rho",
+                                "value": "1"
+                            },
+                            {
+                                "description": "First Lamé coefficient",
+                                "help": "\\lambda is the first Lamé coefficient of the elastic wave equation.",
+                                "name": "lambda",
+                                "value": "0.4"
+                            },
+                            {
+                                "description": "Second Lamé coefficient",
+                                "help": "\\mu is the second Lamé coefficient of the elastic wave equation.",
+                                "name": "mu",
+                                "value": "0.15"
+                            },
+                            {
+                                "description": "Computational domain length",
+                                "help": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                                "name": "L",
+                                "value": "10"
+                            },
+                            {
+                                "description": "Final time",
+                                "help": "T is the final time of the simulation. The default calculation time is [0, T].",
+                                "name": "T",
+                                "value": "1"
+                            }
+                        ],
+                        "par_func": [],
+                        "type": "equation_elasticWave"
+                    },
+                    "hamiltonian": [
+                        {
+                            "description": "Preprocessing",
+                            "help": "Define the velocity and stress operator, the original equation can be transformed into a first-order formulation.",
+                            "latex": "$H = -|0\\rangle \\langle 1| \\otimes \\hat{p} - |1\\rangle \\langle 0| \\otimes \\hat{p}$",
+                            "name": "Velocity-stress formulation",
+                            "type": "hamiltonian_velocity",
+                            "derivative": {
+                                "1": "a"
+                            }
+                        }
+                    ],
+                    "initialCondition": [
+                        {
+                            "latex": "$v(x, 0) = 0, \\quad \\sigma(x,0) = \\exp(-(x-5)^5)$",
+                            "name": "Elastic wave equation initial value",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_elastic"
+                        }
+                    ],
+                    "type": "blackScholes"
+                },
+                {
+                    "boundaryCondition": [
+                        {
+                            "latex": "$u(0, t) = u(L, t)$",
+                            "name": "Periodic boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_periodic"
+                        },
+                        {
+                            "latex": "$u(0, t) = g_1, u(L, t) = g_2$",
+                            "name": "Constant Dirichlet boundary",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "boundaryCondition_dirichlet"
+                        }
+                    ],
+                    "discreteFormat": [
+                        {
+                            "latex": "$\\Delta u_{i} \\approx -\\frac{\\Delta t}{\\Delta x} u_{i} (u_{i}^{n} - u_{i-1}^{n})+\\nu \\frac{\\Delta t}{\\Delta x^2} (u_{i+1}^{n} - 2u_{i}^{n} + u_{i-1}^{n}), u_{i} > 0$",
+                            "name": "Upwind scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_upwind"
+                        },
+                        {
+                            "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{2\\Delta x} u_{i}(u_{i+1}^{n} - u_{i-1}^{n})+\\nu \\frac{\\Delta t}{\\Delta x^2} (u_{i+1}^{n} - 2u_{i}^{n} + u_{i-1}^{n})$",
+                            "name": "Central difference scheme",
+                            "par_fix": [
+                                {
+                                    "description": "Number of spatial qubits",
+                                    "help": "nx (which can take multiple values) specifies the number of spatial qubits, controlling the precision of the spatial discretization.",
+                                    "name": "nx",
+                                    "value": "4"
+                                }
+                            ],
+                            "par_func": [],
+                            "type": "discreteFormat_central"
+                        }
+                    ],
+                    "equation": {
+                        "boundaryCondition": "boundaryCondition_periodic",
+                        "discreteFormat": "discreteFormat_upwind",
+                        "hamiltonian": "hamiltonian_levelset",
+                        "initialCondition": "initialCondition_Gaussian",
+                        "latex": "$\\frac{\\partial u}{\\partial t} + u \\frac{\\partial u}{\\partial x}=\\nu \\frac{\\partial^2 u}{\\partial x^2}$",
+                        "name": "1D Burgers equation",
+                        "par_fix": [
+                            {
+                                "description": "Diffusion coefficient",
+                                "help": "$\\nu$ is the diffusion coefficient of the burgers equation.",
+                                "name": "nu",
+                                "value": "0"
+                            },
+                            {
+                                "description": "Computational domain length",
+                                "help": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                                "name": "L",
+                                "value": "2"
+                            },
+                            {
+                                "description": "Final time",
+                                "help": "T is the final time of the simulation. The default calculation time is [0, T].",
+                                "name": "T",
+                                "value": "0.2"
+                            }
+                        ],
+                        "par_func": [],
+                        "type": "equation_burgers"
+                    },
+                    "hamiltonian": [
+                        {
+                            "description": "Preprocessing",
+                            "help": "Transform a nonlinear PDE to a higher-dimension linear PDE by using level set method",
+                            "latex": "$H = l\\hat{p}+\\nu\\hat{\\eta}\\otimes\\hat{p}^2 \\approx -lD^{\\pm}/i-\\nu D_{\\eta}\\otimes(D^{\\pm})^2$",
+                            "name": "Level set method",
+                            "type": "hamiltonian_levelset",
+                            "derivative": {
+                                "1": "a"
+                            }
+                        }
+                    ],
+                    "initialCondition": [
+                        {
+                            "latex": "$u(x, 0) = e^{-(x-L/2)^2} $",
+                            "name": "Gaussian initial condition",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_Gaussian"
+                        },
+                        {
+                            "latex": "$u(x, 0) = \\sin(2\\pi x / L)$",
+                            "name": "Sine function",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_sin"
+                        },
+                        {
+                            "latex": "$u(x, 0) = 0, \\ x\\in [0, L/2), \\quad u(x, 0) = 1, \\ x\\in [L/2, L]$",
+                            "name": "Discontinuous function",
+                            "par_fix": [],
+                            "par_func": [],
+                            "type": "initialCondition_discontinuous"
+                        }
+                    ],
+                    "type": "burgers"
+                }
+            ]
+        },
+        {
+            "type": "solutionMethod",
+            "options": [
+                {
+                    "help": "The hamiltonian evolution is classically implemented, i.e., use scipy.expm to compute the matrix exponential.",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = -i (\\eta H_1 + H_2) u$",
+                    "name": "Classical implementation",
+                    "par_fix": [
+                        {
+                            "description": "Number of ancilla qubits",
+                            "help": "na (which can take multiple values) specifies the number of ancilla qubits, governing the discretization accuracy of the parameter p in the Schrödingerization method.",
+                            "name": "na",
+                            "value": "7"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "solutionMethod_classical"
+                },
+                {
+                    "help": "The hamiltonian evolution operator is implemented using the Lie-Trotter method. It can be decomposed into the combinations of the evolution operator U1, U2 of the Hamiltonian H1, H2, respectively.",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = -i (\\eta H_1 + H_2) u$",
+                    "name": "Lie-Trotter",
+                    "par_fix": [
+                        {
+                            "description": "Number of ancilla qubits",
+                            "help": "na (which can take multiple values) specifies the number of ancilla qubits, governing the discretization accuracy of the parameter p in the Schrödingerization method.",
+                            "name": "na",
+                            "value": "6"
+                        },
+                        {
+                            "description": "Time step",
+                            "help": "dt is the time step, which determines the time discretization accuracy of the Trotter method.",
+                            "name": "dt",
+                            "value": "0.05"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "solutionMethod_trotter"
+                },
+                {
+                    "help": "The hamiltonian evolution operator is implemented using the block-encoding method. One can first construct the block-encoding of the Hamiltonian H1, H2, and then use the quantum signal processing (QSP) method to construct the final block-encoding.",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = -i (\\eta H_1 + H_2) u$",
+                    "name": "Block-encoding",
+                    "par_fix": [
+                        {
+                            "description": "Number of ancilla qubits",
+                            "help": "na (which can take multiple values) specifies the number of ancilla qubits, governing the discretization accuracy of the parameter p in the Schrödingerization method.",
+                            "name": "na",
+                            "value": "5"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "solutionMethod_block"
+                }
+            ]
+        }
+    ]
+}

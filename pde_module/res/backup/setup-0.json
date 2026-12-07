@@ -1,0 +1,414 @@
+{
+    "data": [
+        {
+            "type": "equation",
+            "options": [
+                {
+                    "hamiltonian": "$H = a \\hat{\\eta} \\otimes \\hat{p}^2 \\approx D_{\\eta} \\otimes (D^{\\pm})^2$",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = a \\frac{\\partial^2 u}{\\partial x^2}$",
+                    "name_en": "1D Heat equation",
+                    "name_zh": "1D 热方程",
+                    "par_fix": [
+                        {
+                            "description_en": "Diffusion coefficient",
+                            "description_zh": "扩散系数",
+                            "help_en": "a is the coefficient of the heat equation, which determines the speed of heat diffusion. It requires a > 0.",
+                            "help_zh": "a为热方程的扩散系数，决定了热量的扩散速度。要求a>0。",
+                            "name": "a",
+                            "value": "0.1"
+                        },
+                        {
+                            "description_en": "Computational domain length",
+                            "description_zh": "计算区域长度",
+                            "help_en": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                            "help_zh": "L为计算区域的长度，默认计算区域为[0, L]。",
+                            "name": "L",
+                            "value": "17"
+                        },
+                        {
+                            "description_en": "Final time",
+                            "description_zh": "计算时间",
+                            "help_en": "T is the final time of the simulation.",
+                            "help_zh": "T为计算的最终时间，默认计算时间为[0, T]。",
+                            "name": "T",
+                            "value": "1"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "equation_heat"
+                },
+                {
+                    "hamiltonian": "$H = \\hat{\\eta} \\otimes \\left( a_1 \\hat{p}_x^2 + a_2 \\hat{p}_y^2 \\right) \\approx D_{\\eta} \\otimes \\left((D^{\\pm})^2 \\otimes I + I \\otimes (D^{\\pm})^2 \\right)$",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = a_1 \\frac{\\partial^2 u}{\\partial x^2} + a_2 \\frac{\\partial^2 u}{\\partial y^2}$",
+                    "name_en": "2D Heat equation",
+                    "name_zh": "2D 热方程",
+                    "par_fix": [
+                        {
+                            "description_en": "Diffusion coefficient",
+                            "description_zh": "扩散系数",
+                            "help_en": "a is the coefficient of the heat equation, which determines the speed of heat diffusion. It requires a > 0.",
+                            "help_zh": "a为热方程的扩散系数，决定了热量的扩散速度。要求a>0。",
+                            "name": "a",
+                            "value": "0.1, 0.1"
+                        },
+                        {
+                            "description_en": "Computational domain length",
+                            "description_zh": "计算区域长度",
+                            "help_en": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                            "help_zh": "L为计算区域的长度，默认计算区域为[0, L]。",
+                            "name": "L",
+                            "value": "17"
+                        },
+                        {
+                            "description_en": "Final time",
+                            "description_zh": "计算时间",
+                            "help_en": "T is the final time of the simulation.",
+                            "help_zh": "T为计算的最终时间，默认计算时间为[0, T]。",
+                            "name": "T",
+                            "value": "1"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "equation_heat2d"
+                },
+                {
+                    "hamiltonian": "$H = \\hat{p} \\approx D^{\\pm}$",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = a \\frac{\\partial u}{\\partial x}$",
+                    "name_en": "1D Advection equation",
+                    "name_zh": "1D 对流方程",
+                    "par_fix": [
+                        {
+                            "description_en": "Velocity",
+                            "description_zh": "对流速度",
+                            "help_en": "a is the velocity of the advection equation, which determines the speed of wave propagation. The upwind scheme is related to the sign of a.",
+                            "help_zh": "a为对流方程的速度，决定了波的传播速度。迎风格式与a的正负相关。",
+                            "name": "a",
+                            "value": "0.1"
+                        },
+                        {
+                            "description_en": "Computational domain length",
+                            "description_zh": "计算区域长度",
+                            "help_en": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                            "help_zh": "L为计算区域的长度，默认计算区域为[0, L]。",
+                            "name": "L",
+                            "value": "16"
+                        },
+                        {
+                            "description_en": "Final time",
+                            "description_zh": "计算时间",
+                            "help_en": "T is the final time of the simulation. The default calculation time is [0, T].",
+                            "help_zh": "T为计算的最终时间，默认计算时间为[0, T]。",
+                            "name": "T",
+                            "value": "1"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "equation_advection"
+                },
+                {
+                    "hamiltonian": "$H = I \\otimes \\left( r - \\frac{\\sigma^2}{2} \\right) \\hat{p} + \\hat{\\eta} \\otimes \\left( \\frac{\\sigma^2}{2} \\hat{p}^2 - r \\right) $",
+                    "latex": "$\\frac{\\partial u}{\\partial t} = \\left( r - \\frac{\\sigma^2}{2} \\right) \\frac{\\partial u}{\\partial x} + \\frac{\\sigma^2}{2} \\frac{\\partial^2 u}{\\partial x^2} - ru$",
+                    "name_en": "1D Black Scholes equation",
+                    "name_zh": "1D Black Scholes方程",
+                    "par_fix": [
+                        {
+                            "description_en": "Exercise price",
+                            "description_zh": "行权价格",
+                            "help_en": "K is the exercise price of the Black Scholes equation, which determines the price of the stock when exercising the right.",
+                            "help_zh": "K为Black Scholes方程的行权价格，决定了行使权利时股票的价格。",
+                            "name": "K",
+                            "value": "30"
+                        },
+                        {
+                            "description_en": "Risk-free interest rate",
+                            "description_zh": "无风险利率",
+                            "help_en": "r is the risk-free interest rate of the Black Scholes equation, which represents the annualized return of risk-free assets.",
+                            "help_zh": "r为无风险利率，表示无风险资产的年化收益率。",
+                            "name": "r",
+                            "value": "0.02"
+                        },
+                        {
+                            "description_en": "Volatility",
+                            "description_zh": "波动率",
+                            "help_en": "\\sigma is the volatility of the Black Scholes equation, which represents the standard deviation of stock price changes.",
+                            "help_zh": "\\sigma为波动率，表示股票价格变动的标准差。",
+                            "name": "sigma",
+                            "value": "0.3"
+                        },
+                        {
+                            "description_en": "Final time",
+                            "description_zh": "计算时间",
+                            "help_en": "T is the final time of the simulation. The default calculation time is [0, T].",
+                            "help_zh": "T为计算的最终时间，默认计算时间为[0, T]。",
+                            "name": "T",
+                            "value": "1"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "equation_blackScholes"
+                },
+                {
+                    "hamiltonian": "$H = -|0\\rangle \\langle 1| \\otimes \\hat{p} - |1\\rangle \\langle 0| \\otimes \\hat{p}$",
+                    "latex": "$\\rho \\frac{\\partial^2 \\mathbf{u}}{\\partial t^2} = (\\lambda + \\mu) \\nabla (\\nabla \\cdot \\mathbf{u}) + \\mu \\nabla^2 \\mathbf{u}$",
+                    "name_en": "1D Elastic wave equation",
+                    "name_zh": "1D 弹性波方程",
+                    "par_fix": [
+                        {
+                            "description_en": "Density of the medium",
+                            "description_zh": "介质密度",
+                            "help_en": "\\rho is the density of the medium in the elastic wave equation, which affects the speed of wave propagation.",
+                            "help_zh": "\\rho为弹性波方程的介质密度，影响波的传播速度。",
+                            "name": "rho",
+                            "value": "1"
+                        },
+                        {
+                            "description_en": "First Lamé coefficient",
+                            "description_zh": "第一拉梅系数",
+                            "help_en": "\\lambda is the first Lamé coefficient of the elastic wave equation.",
+                            "help_zh": "\\lambda为弹性波方程的第一拉梅系数。",
+                            "name": "lambda",
+                            "value": "0.4"
+                        },
+                        {
+                            "description_en": "Second Lamé coefficient",
+                            "description_zh": "第二拉梅系数",
+                            "help_en": "\\mu is the second Lamé coefficient of the elastic wave equation.",
+                            "help_zh": "\\mu为弹性波方程的第二拉梅系数。",
+                            "name": "mu",
+                            "value": "0.15"
+                        },
+                        {
+                            "description_en": "Computational domain length",
+                            "description_zh": "计算区域长度",
+                            "help_en": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                            "help_zh": "L为计算区域的长度，默认计算区域为[0, L]。",
+                            "name": "L",
+                            "value": "10"
+                        },
+                        {
+                            "description_en": "Final time",
+                            "description_zh": "计算时间",
+                            "help_en": "T is the final time of the simulation. The default calculation time is [0, T].",
+                            "help_zh": "T为计算的最终时间，默认计算时间为[0, T]。",
+                            "name": "T",
+                            "value": "1"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "equation_elasticWave"
+                },
+                {
+                    "hamiltonian": "$H = u\\hat{p}-\\nu\\hat{p}^2 \\approx uD^{\\pm}-\\nu(D^{\\pm})$",
+                    "latex": "$\\frac{\\partial u}{\\partial t} + u \\frac{\\partial u}{\\partial x}=\\nu \\frac{\\partial^2 u}{\\partial x^2}$",
+                    "name_en": "1D Burgers equation",
+                    "name_zh": "1D Burgers方程",
+                    "par_fix": [
+                        {
+                            "description_en": "Diffusion coefficient",
+                            "description_zh": "扩散系数",
+                            "help_en": "$\\nu$ is the diffusion coefficient of the burgers equation.",
+                            "help_zh": "$\\nu$ 为burgers方程的扩散系数。",
+                            "name": "nu",
+                            "value": "0"
+                        },
+                        {
+                            "description_en": "Computational domain length",
+                            "description_zh": "计算区域长度",
+                            "help_en": "L is the length of the computational domain, and the default computational domain is [0, L].",
+                            "help_zh": "L为计算区域的长度，默认计算区域为[0, L]。",
+                            "name": "L",
+                            "value": "2"
+                        },
+                        {
+                            "description_en": "Final time",
+                            "description_zh": "计算时间",
+                            "help_en": "T is the final time of the simulation. The default calculation time is [0, T].",
+                            "help_zh": "T为计算的最终时间，默认计算时间为[0, T]。",
+                            "name": "T",
+                            "value": "0.2"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "equation_burgers"
+                }
+            ]
+        },
+        {
+            "type": "boundaryCondition",
+            "options": [
+                {
+                    "latex": "$u(0, t) = g_1, u(L, t) = g_2$",
+                    "name_en": "Constant Dirichlet boundary",
+                    "name_zh": "齐次迪利克雷边界",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "boundaryCondition_dirichlet"
+                },
+                {
+                    "latex": "$u(0, t) = u(L, t)$",
+                    "name_en": "Periodic boundary",
+                    "name_zh": "周期边界",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "boundaryCondition_periodic"
+                },
+                {
+                    "latex": "$u(x, t) = -e^{x}, \\ x \\to -\\infty, \\quad u(x, t) = -Ke^{-rt}, \\ x \\to +\\infty$",
+                    "name_en": "BS-European option boundary",
+                    "name_zh": "BS-欧式期权边界",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "boundaryCondition_bsEuropean"
+                }
+            ]
+        },
+        {
+            "type": "initialCondition",
+            "options": [
+                {
+                    "latex": "$u(x, 0) = \\sin(2\\pi x / L)$",
+                    "name_en": "Sine function",
+                    "name_zh": "Sine函数",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "initialCondition_sin"
+                },
+                {
+                    "latex": "$u(x, 0) = 0, \\ x\\in [0, L/2), \\quad u(x, 0) = 1, \\ x\\in [L/2, L]$",
+                    "name_en": "Discontinuous function",
+                    "name_zh": "间断函数",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "initialCondition_discontinuous"
+                },
+                {
+                    "latex": "$u(x, 0) = \\max(-K, -e^{x})$",
+                    "name_en": "BS-European option initial value",
+                    "name_zh": "BS-欧式期权初值",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "initialCondition_bsEuropean"
+                },
+                {
+                    "latex": "$v(x, 0) = 0, \\quad \\sigma(x,0) = \\exp(-(x-5)^5)$",
+                    "name_en": "Elastic wave equation initial value",
+                    "name_zh": "弹性波方程初值",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "initialCondition_elastic"
+                },
+                {
+                    "latex": "$u(x,y,0) = \\sin(\\pi x/L) \\sin(\\pi y/L)$",
+                    "name_en": "2D Heat equation initial value",
+                    "name_zh": "2D 热方程初值",
+                    "par_fix": [],
+                    "par_func": [],
+                    "type": "initialCondition_heat2d"
+                }
+            ]
+        },
+        {
+            "type": "discreteFormat",
+            "options": [
+                {
+                    "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x^2} (u_{i+1}^{n} - 2u_{i}^{n} + u_{i-1}^{n})$",
+                    "name_en": "Central difference scheme",
+                    "name_zh": "中心差分法",
+                    "par_fix": [
+                        {
+                            "description_en": "Number of spatial qubits",
+                            "description_zh": "空间量子比特数",
+                            "help_en": "nx is the number of spatial qubits, which determines the accuracy of spatial discretization.",
+                            "help_zh": "nx为空间量子比特数，决定了空间离散化的精度。",
+                            "name": "nx",
+                            "value": "4"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "discreteFormat_central"
+                },
+                {
+                    "latex": "$\\Delta u_{i} \\approx \\frac{\\Delta t}{\\Delta x} (u_{i}^{n} - u_{i-1}^{n}), a > 0$",
+                    "name_en": "Upwind scheme",
+                    "name_zh": "迎风格式",
+                    "par_fix": [
+                        {
+                            "description_en": "Number of spatial qubits",
+                            "description_zh": "空间量子比特数",
+                            "help_en": "nx is the number of spatial qubits, which determines the accuracy of spatial discretization.",
+                            "help_zh": "nx为空间量子比特数，决定了空间离散化的精度。",
+                            "name": "nx",
+                            "value": "4"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "discreteFormat_upwind"
+                }
+            ]
+        },
+        {
+            "type": "solutionMethod",
+            "options": [
+                {
+                    "latex": "$\\frac{\\partial u}{\\partial t} = -i (\\eta H_1 + H_2) u$",
+                    "name_en": "Classical implementation",
+                    "name_zh": "经典实现",
+                    "par_fix": [
+                        {
+                            "description_en": "Number of ancilla qubits",
+                            "description_zh": "辅助量子比特数",
+                            "help_en": "na is the number of ancilla qubits, which determines the discretization accuracy of p in the Schrodingerization method.",
+                            "help_zh": "na为辅助量子比特数，决定了薛定谔化方法对p的离散精度。",
+                            "name": "na",
+                            "value": "5"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "solutionMethod_classical"
+                },
+                {
+                    "latex": "$\\frac{\\partial u}{\\partial t} = -i (\\eta H_1 + H_2) u$",
+                    "name_en": "Lie-Trotter",
+                    "name_zh": "Lie-Trotter",
+                    "par_fix": [
+                        {
+                            "description_en": "Number of ancilla qubits",
+                            "description_zh": "辅助量子比特数",
+                            "help_en": "na is the number of ancilla qubits, which determines the discretization accuracy of p in the Schrodingerization method.",
+                            "help_zh": "na为辅助量子比特数，决定了薛定谔化方法对p的离散精度。",
+                            "name": "na",
+                            "value": "5"
+                        },
+                        {
+                            "description_en": "Time step",
+                            "description_zh": "时间步长",
+                            "help_en": "dt is the time step, which determines the time discretization accuracy of the Trotter method.",
+                            "help_zh": "dt为时间步长，决定了Trotter方法的时间离散化精度。",
+                            "name": "dt",
+                            "value": "0.05"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "solutionMethod_trotter"
+                },
+                {
+                    "latex": "$\\frac{\\partial u}{\\partial t} = -i (\\eta H_1 + H_2) u$",
+                    "name_en": "Block-encoding",
+                    "name_zh": "Block-encoding",
+                    "par_fix": [
+                        {
+                            "description_en": "Number of ancilla qubits",
+                            "description_zh": "辅助量子比特数",
+                            "help_en": "na is the number of ancilla qubits, which determines the discretization accuracy of p in the Schrodingerization method.",
+                            "help_zh": "na为辅助量子比特数，决定了薛定谔化方法对p的离散精度。",
+                            "name": "na",
+                            "value": "5"
+                        }
+                    ],
+                    "par_func": [],
+                    "type": "solutionMethod_block"
+                }
+            ]
+        }
+    ]
+}

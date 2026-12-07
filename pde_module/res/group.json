@@ -1,0 +1,224 @@
+{
+    "setup-0.json": [
+        {
+            "groupIndex": "heat",
+            "groupName": "Heat equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "advection",
+            "groupName": "Advection equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "blackScholes",
+            "groupName": "Black-Scholes equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "elasticWave",
+            "groupName": "Elastic wave equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "burgers",
+            "groupName": "Burgers equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "traffic",
+            "groupName": "Traffic flow equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Schrödinger",
+            "groupName": "Schrödinger equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Helmholtz",
+            "groupName": "Helmholtz equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "multiscale",
+            "groupName": "Multiscale equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Maxwell",
+            "groupName": "Maxwell equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },       
+        {
+            "groupIndex": "stochastic",
+            "groupName": "Stochastic differential equations",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "wsdlgk",
+            "groupName": "Test equation",
+            "parentIndex": "root",
+            "selfType": "custom"
+        }
+    ],
+    "setup-1.json": [
+        {
+            "groupIndex": "heat",
+            "groupName": "Heat equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "advection",
+            "groupName": "Advection equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "blackScholes",
+            "groupName": "Black-Scholes equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "elasticWave",
+            "groupName": "Elastic wave equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "burgers",
+            "groupName": "Burgers equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "traffic",
+            "groupName": "Traffic flow equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Schrödinger",
+            "groupName": "Schrödinger equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Helmholtz",
+            "groupName": "Helmholtz equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "multiscale",
+            "groupName": "Multiscale equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Maxwell",
+            "groupName": "Maxwell equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },       
+        {
+            "groupIndex": "stochastic",
+            "groupName": "Stochastic differential equations",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "wsdlgk",
+            "groupName": "Test equation",
+            "parentIndex": "root",
+            "selfType": "custom"
+        }
+    ],
+    "setup-2.json": [
+        {
+            "groupIndex": "heat",
+            "groupName": "Heat equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "advection",
+            "groupName": "Advection equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "blackScholes",
+            "groupName": "Black-Scholes equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "elasticWave",
+            "groupName": "Elastic wave equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "burgers",
+            "groupName": "Burgers equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "traffic",
+            "groupName": "Traffic flow equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Schrödinger",
+            "groupName": "Schrödinger equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Helmholtz",
+            "groupName": "Helmholtz equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "multiscale",
+            "groupName": "Multiscale equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "Maxwell",
+            "groupName": "Maxwell equation",
+            "parentIndex": "root",
+            "selfType": "default"
+        },       
+        {
+            "groupIndex": "stochastic",
+            "groupName": "Stochastic differential equations",
+            "parentIndex": "root",
+            "selfType": "default"
+        },
+        {
+            "groupIndex": "wsdlgk",
+            "groupName": "Test equation",
+            "parentIndex": "root",
+            "selfType": "custom"
+        }
+    ]
+}
